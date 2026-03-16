@@ -1,0 +1,250 @@
+{
+  "app_entry": {
+    "entries": [
+      {
+        "activity": ".user.LoginActivity",
+        "manifest": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\AndroidManifest.xml",
+        "type": "launcher_activity"
+      }
+    ]
+  },
+  "feature_count": 10,
+  "features": [
+    {
+      "anchors": [
+        "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_btnAddSubTask",
+      "listener_type": "setOnClickListener",
+      "name": "添加子任务",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "content_desc": "",
+        "hint": "",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\fragment_ai.xml",
+        "screen_title": "智能计划本",
+        "text": "添加子任务",
+        "view_id": "btnAddSubTask"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_AI_btnAiTask",
+      "listener_type": "setOnClickListener",
+      "name": "AI",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "content_desc": "",
+        "hint": "",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\fragment_ai.xml",
+        "screen_title": "智能计划本",
+        "text": "AI任务拆分",
+        "view_id": "btnAiTask"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_btnEndTaskSession",
+      "listener_type": "setOnClickListener",
+      "name": "结束本次任务",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "content_desc": "",
+        "hint": "",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\fragment_ai.xml",
+        "screen_title": "智能计划本",
+        "text": "结束本次任务",
+        "view_id": "btnEndTaskSession"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+        "com.example.smartplanner.UI.MainActivity.onCreate#3d403d2392"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {
+        "navigation": [
+          "com.example.smartplanner.UI.MainActivity"
+        ],
+        "storage": [
+          "SharedPreferences",
+          "commit/apply"
+        ],
+        "toast": [
+          "请输入邮箱和密码",
+          "邮箱或密码错误"
+        ]
+      },
+      "id": "com.example.smartplanner.user.LoginActivity_btn_login",
+      "listener_type": "setOnClickListener",
+      "name": "登录",
+      "screen": "com.example.smartplanner.user.LoginActivity",
+      "ui_evidence": {
+        "content_desc": "",
+        "hint": "",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\activity_login.xml",
+        "screen_title": "登录",
+        "text": "开始唤醒",
+        "view_id": "btn_login"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.user.UserService.register#4e5f75331e",
+        "com.example.smartplanner.user.UserService.isEmailExists#1b1300f40f"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {
+        "navigation": [
+          "LoginActivity"
+        ],
+        "toast": [
+          "注册失败，请重试",
+          "注册成功，请登录",
+          "请填写所有字段",
+          "邮箱已存在"
+        ]
+      },
+      "id": "com.example.smartplanner.user.RegisterActivity_btn_register",
+      "listener_type": "setOnClickListener",
+      "name": "注册",
+      "screen": "com.example.smartplanner.user.RegisterActivity",
+      "ui_evidence": {
+        "content_desc": "",
+        "hint": "",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\activity_register.xml",
+        "screen_title": "注册",
+        "text": "进入",
+        "view_id": "btn_register"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_TaskAdapter_cbTask",
+      "listener_type": "setOnCheckedChangeListener",
+      "name": "任务项：勾选完成",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "adapter": "TaskAdapter",
+        "content_desc": "",
+        "hint": "",
+        "item_layout_name": "task_item",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\task_item.xml",
+        "screen_title": "智能计划本",
+        "text": "",
+        "view_id": "cbTask"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_TaskAdapter_btnStartTimer",
+      "listener_type": "setOnClickListener",
+      "name": "任务项：开始",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "adapter": "TaskAdapter",
+        "content_desc": "",
+        "hint": "",
+        "item_layout_name": "task_item",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\task_item.xml",
+        "screen_title": "智能计划本",
+        "text": "开始",
+        "view_id": "btnStartTimer"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_TaskAdapter_btnEdit",
+      "listener_type": "setOnClickListener",
+      "name": "任务项：编辑",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "adapter": "TaskAdapter",
+        "content_desc": "",
+        "hint": "",
+        "item_layout_name": "task_item",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\task_item.xml",
+        "screen_title": "智能计划本",
+        "text": "编辑",
+        "view_id": "btnEdit"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.AiFragment_TaskAdapter_btnDelete",
+      "listener_type": "setOnClickListener",
+      "name": "任务项：删除",
+      "screen": "com.example.smartplanner.UI.AiFragment",
+      "ui_evidence": {
+        "adapter": "TaskAdapter",
+        "content_desc": "",
+        "hint": "",
+        "item_layout_name": "task_item",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\task_item.xml",
+        "screen_title": "智能计划本",
+        "text": "删除",
+        "view_id": "btnDelete"
+      }
+    },
+    {
+      "anchors": [
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8"
+      ],
+      "confidence": "high",
+      "declared_onclick": "",
+      "effects": {},
+      "id": "com.example.smartplanner.UI.LogFragment_TaskLogGroupAda_8c6826b9",
+      "listener_type": "setOnClickListener",
+      "name": "日志分组：查看详情",
+      "screen": "com.example.smartplanner.UI.LogFragment",
+      "ui_evidence": {
+        "adapter": "TaskLogGroupAdapter",
+        "content_desc": "",
+        "hint": "",
+        "item_layout_name": "item_task_log_group",
+        "layout_file": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00\\smartplanner\\app\\src\\main\\res\\layout\\item_task_log_group.xml",
+        "screen_title": "",
+        "text": "",
+        "view_id": "itemView"
+      }
+    }
+  ],
+  "generated_at": "2026-03-16 15:50:14",
+  "project_root": "D:\\nju\\源代码解析\\TraceSystem\\uploads\\39ab4337-e30a-409d-8130-6a8dd587bc00"
+}

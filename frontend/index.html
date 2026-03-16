@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TraceSystem - 源代码分析平台</title>
+    <link rel="stylesheet" href="./styles.css?v=20260316-4" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.23.0/cytoscape.min.js"></script>
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="topbar">
+        <div class="topbar__left">
+          <div class="brand">
+            <svg class="brand__logo" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#228be6;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#15aabf;stop-opacity:1" />
+                </linearGradient>
+                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="2" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+              <rect width="40" height="40" rx="10" fill="url(#brandGradient)" />
+              <g transform="translate(8, 8)" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <!-- Main trunk -->
+                <path d="M7 21V5" opacity="0.9"/>
+                <!-- Branch -->
+                <path d="M7 13c0 4 3 6 8 6h2" opacity="0.9"/>
+                <!-- Dots -->
+                <circle cx="7" cy="5" r="2.5" fill="white" stroke="none"/>
+                <circle cx="7" cy="21" r="2.5" fill="white" stroke="none"/>
+                <circle cx="19" cy="19" r="2.5" fill="white" stroke="none"/>
+              </g>
+            </svg>
+            TraceSystem
+          </div>
+          <nav class="nav">
+            <a class="nav__item" href="#/home">AI 对话</a>
+            <a class="nav__item" href="#/history">历史任务</a>
+            <a class="nav__item" href="#/risk">风险分析</a>
+            <a class="nav__item" href="#/unused">冗余检测</a>
+            <a class="nav__item" href="#/trace">智能追踪</a>
+            <a class="nav__item" href="#/graphs">图谱分析</a>
+            <a class="nav__item" href="#/report">功能详情</a>
+            <a class="nav__item" href="#/iteration">系统优化</a>
+          </nav>
+        </div>
+        <div class="topbar__right">
+          <button class="btn btn--secondary" id="settingsBtn">设置</button>
+        </div>
+      </header>
+
+      <div class="main-area">
+        <!-- 首页视图 -->
+        <main id="view-home" class="view-section">
+          <div class="chat-layout">
+            <aside class="chat-projects">
+              <div class="chat-projects__header">
+                <div style="font-weight: 700;">已检测项目</div>
+                <div class="muted" style="font-size: 12px;" id="ragProjectHint">选择项目后再发起对话</div>
+              </div>
+              <div class="chat-projects__list" id="ragProjectList">
+                <div class="muted" style="padding: 16px;">加载中...</div>
+              </div>
+            </aside>
+            <section class="chat-main card">
+              <div class="card__header" style="display:flex; justify-content:space-between; gap:12px; align-items:center;">
+                <span>项目 AI 对话 (RAG MVP)</span>
+                <span class="pill" id="ragActiveProject">未选择项目</span>
+              </div>
+              <div class="chat-messages" id="chatMessages">
+                <div class="chat-empty">请选择左侧项目，然后在下方输入问题。<br/>可提问：意图链、关键类、风险点、功能实现位置。</div>
+              </div>
+              <div class="chat-evidence" id="chatEvidence"></div>
+              <div class="chat-input-row">
+                <input id="chatInput" class="input" type="text" placeholder="例如：登录功能的核心调用链和风险点是什么？" />
+                <button id="chatSendBtn" class="btn">发送</button>
+              </div>
+            </section>
+          </div>
+        </main>
+
+        <!-- 历史记录视图 -->
+        <main id="view-history" class="view-section">
+          <div class="card">
+            <div class="card__header">上传与任务历史</div>
+            <div class="card__body">
+              <div class="upload-zone" id="uploadZone">
+                <div class="upload-icon">📁</div>
+                <div class="upload-text">点击或拖拽 Zip 源码包上传分析</div>
+                <input type="file" id="fileInput" accept=".zip" style="display: none;" />
+              </div>
+            </div>
+            <div class="list" id="historyList"></div>
+          </div>
+        </main>
+
+        <!-- 风险分析视图 -->
+        <main id="view-risk" class="view-section">
+          <div class="card" style="margin-bottom: 24px;">
+            <div class="card__header">全局风险</div>
+            <div class="card__body" id="globalRiskPanel"></div>
+          </div>
+          <div id="moduleRiskList"></div>
+        </main>
+
+        <!-- 冗余检测视图 -->
+        <main id="view-unused" class="view-section">
+          <div class="card">
+            <div class="card__header">
+              <span>冗余代码与资源</span>
+              <span id="unusedCountBadge" class="pill pill--warn">0</span>
+            </div>
+            <div class="card__body">
+              <div id="unusedList" class="list"></div>
+            </div>
+          </div>
+        </main>
+
+        <!-- 智能追踪视图 -->
+        <main id="view-trace" class="view-section">
+          <div class="card">
+            <div class="card__header">功能语义追踪</div>
+            <div class="card__body">
+              <div style="display: flex; gap: 8px; margin-bottom: 16px;">
+                <input type="text" id="traceInput" class="input" placeholder="输入功能描述（如：登录校验、支付流程）..." style="flex: 1;" />
+                <button id="traceBtn" class="btn">开始追踪</button>
+              </div>
+              <div id="traceResults" class="list">
+                <div class="muted">请输入描述并点击追踪...</div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <!-- 图谱分析视图 (M6/M7/M10) -->
+        <main id="view-graphs" class="view-section">
+          <div class="dashboard-grid" style="height: calc(100vh - 100px); grid-template-rows: auto 1fr;">
+            <!-- 概览卡片 -->
+            <div class="card" style="grid-column: 1 / -1; margin-bottom: 0;">
+              <div class="card__header" style="display: flex; justify-content: space-between; align-items: center;">
+                <span>图谱概览 (Knowledge Graph)</span>
+                <div style="font-size: 12px; font-weight: normal;">
+                  <span class="pill pill--ok">Feature</span>
+                  <span class="pill pill--warn">Module</span>
+                  <span class="pill pill--info">File</span>
+                </div>
+              </div>
+              <div class="card__body" style="padding: 8px 16px;">
+                <div class="stats-mini" style="margin-bottom: 0;">
+                  <div class="stat-mini__item">
+                    <span class="stat-mini__label">节点数</span>
+                    <span class="stat-mini__val" id="statKgNodes">-</span>
+                  </div>
+                  <div class="stat-mini__item">
+                    <span class="stat-mini__label">CFG 边数</span>
+                    <span class="stat-mini__val" id="statCfgCount">-</span>
+                  </div>
+                  <div class="stat-mini__item">
+                    <span class="stat-mini__label">DFG 边数</span>
+                    <span class="stat-mini__val" id="statDfgCount">-</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 图形化展示区域 -->
+            <div class="card" style="grid-column: 1 / -1; display: flex; flex-direction: column; overflow: hidden; height: 100%;">
+              <div style="display: flex; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+                <select id="graphFeatureSelect" class="input" style="min-width: 260px;">
+                  <option value="">选择功能需求...</option>
+                </select>
+                <select id="graphDepthSelect" class="input" style="width: 120px;">
+                  <option value="1">深度 1</option>
+                  <option value="2" selected>深度 2</option>
+                  <option value="3">深度 3</option>
+                </select>
+                <select id="graphLayoutSelect" class="input" style="width: 160px;">
+                  <option value="breadthfirst" selected>流程布局</option>
+                  <option value="cose">弹性布局</option>
+                  <option value="concentric">层次布局</option>
+                  <option value="circle">环形布局</option>
+                </select>
+                <button id="graphApplyBtn" class="btn">按功能重绘</button>
+                <button id="resetZoomBtn" class="btn btn--secondary">重置视角</button>
+              </div>
+
+              <div style="display: flex; min-height: 0; flex: 1;">
+                <div id="cy" style="flex: 3; background: #f8fafc; border-right: 1px solid #e2e8f0;"></div>
+                <div id="graphDetails" style="flex: 1; padding: 16px; overflow-y: auto; background: white; min-width: 300px;">
+                  <div class="muted">先选择一个功能，再点击“按功能重绘”。</div>
+                  <div style="margin-top: 24px; border-top: 1px solid #eee; padding-top: 16px;">
+                     <h4 style="margin-bottom: 8px;">最近数据流 (DFG)</h4>
+                     <div id="dfgList" class="list" style="max-height: 200px; overflow-y: auto;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <main id="view-iteration" class="view-section">
+          <div class="iteration-layout">
+            <aside class="iteration-sidebar">
+              <div class="sidebar__header">
+                <div style="font-weight: 600; font-size: 14px;">优化文档目录</div>
+              </div>
+              <div class="sidebar__content">
+                <div id="iterationList" class="list"></div>
+              </div>
+            </aside>
+            <section class="iteration-content">
+              <div class="card">
+                <div class="card__header">
+                  <span>文档内容</span>
+                  <span id="iterationPath" class="muted" style="font-size: 12px;"></span>
+                </div>
+                <div class="card__body">
+                  <pre id="iterationContent" class="doc-viewer">请选择左侧文档</pre>
+                </div>
+              </div>
+            </section>
+          </div>
+        </main>
+
+        <!-- 详情/演示视图 -->
+        <main id="view-detail" class="view-section">
+          <div class="detail-layout">
+            <aside class="sidebar">
+              <div class="sidebar__header">
+                <div class="stats-mini">
+                  <div class="stat-mini__item" title="已解析功能点">
+                    <span class="stat-mini__label">功能点</span>
+                    <span class="stat-mini__val" id="metricFeatureCount">-</span>
+                  </div>
+                  <div class="stat-mini__item" title="覆盖页面">
+                    <span class="stat-mini__label">页面</span>
+                    <span class="stat-mini__val" id="metricScreenCount">-</span>
+                  </div>
+                  <div class="stat-mini__item" title="调用链片段">
+                    <span class="stat-mini__label">调用链</span>
+                    <span class="stat-mini__val" id="metricChainCount">-</span>
+                  </div>
+                </div>
+                <div style="height: 1px; background: var(--border); margin: 12px 0;"></div>
+                <input id="searchInput" class="input" type="search" placeholder="搜索功能 / Screen..." />
+                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                  <select id="screenSelect" class="input" style="flex: 1;"></select>
+                  <button id="resetFiltersBtn" class="btn btn--secondary">重置</button>
+                </div>
+              </div>
+              <div class="sidebar__content">
+                <div id="listStatus" class="muted" style="padding: 8px 16px; font-size: 12px;"></div>
+                <div id="itemsList" class="list" role="list"></div>
+              </div>
+            </aside>
+
+            <section class="detail-content">
+              <div class="card">
+                <div class="card__header">功能详情</div>
+                <div class="card__body">
+                  <div id="featureMeta" class="kv-grid"></div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card__header">调用链分析</div>
+                <div class="card__body">
+                  <div id="chainPanel"></div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card__header">
+                  <span>源码溯源</span>
+                  <div style="display: flex; gap: 8px;">
+                    <span id="fsStatus" class="muted" style="font-size: 12px; align-self: center;"></span>
+                    <button id="pickRootBtn" class="btn btn--secondary" style="padding: 4px 8px; font-size: 12px;">选择源码目录</button>
+                  </div>
+                </div>
+                <div class="code-viewer">
+                  <div style="background: #e9ecef; padding: 4px 8px; font-size: 11px; color: #495057; border-bottom: 1px solid #dee2e6;" id="codePath"></div>
+                  <pre id="codePre"><code id="codeBlock">请先选择左侧条目，并确保已加载源码目录...</code></pre>
+                </div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal-overlay" id="settingsModal">
+      <div class="modal">
+        <div class="modal__header">
+          <span>系统设置</span>
+          <button class="btn btn--secondary" style="padding: 4px 8px;" onclick="document.getElementById('settingsModal').classList.remove('active')">×</button>
+        </div>
+        <div class="modal__body">
+          <div style="margin-bottom: 16px;">
+            <label style="display: block; font-weight: 500; margin-bottom: 4px;">API Key</label>
+            <input type="password" id="apiKeyInput" class="input" placeholder="输入 API Key 以启用高级功能" />
+            <div class="muted" style="font-size: 12px; margin-top: 4px;">用于访问受保护的后端接口</div>
+          </div>
+          <div style="margin-bottom: 16px;">
+            <label style="display: block; font-weight: 500; margin-bottom: 4px;">默认源码路径 (演示用)</label>
+            <input type="text" id="demoPathInput" class="input" placeholder="例如: D:\Project\SourceCode" />
+          </div>
+        </div>
+        <div class="modal__footer">
+          <button class="btn" id="saveSettingsBtn">保存配置</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js?v=20260316-3"></script>
+  </body>
+</html>

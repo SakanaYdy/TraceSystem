@@ -1,0 +1,574 @@
+{
+  "generated_at": "2026-01-31 21:23:13",
+  "target": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner",
+  "call_graph": {
+    "methods": 223,
+    "edges": 247,
+    "stats": {
+      "files_total": 34,
+      "files_ast_attempted": 34,
+      "files_ast_ok": 34,
+      "files_ast_fail": 0,
+      "files_regex_used": 0,
+      "methods_indexed": 223,
+      "calls_total": 1237,
+      "calls_external": 945,
+      "calls_internal": 292,
+      "edges_added": 292,
+      "calls_internal_unresolved": 0,
+      "calls_found": 292,
+      "calls_unresolved": 0,
+      "calls_ambiguous": 35,
+      "edges_by_resolution": {
+        "fallback_first": 263,
+        "qualified": 16,
+        "same_package": 12,
+        "arg_count": 1
+      },
+      "ast_enabled": true,
+      "ast_parse_rate": 1.0,
+      "ast_fail_rate": 0.0,
+      "regex_fallback_rate": 0.0
+    }
+  },
+  "entry_points": [
+    "com.example.smartplanner.TaskLogGroupAdapter$OnGroupClickListener.onClick#1470607d9b",
+    "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+    "com.example.smartplanner.TimerActivity.onDestroy#970e2fe096",
+    "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2",
+    "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2",
+    "com.example.smartplanner.UI.LogFragment.onCreateView#1da0be96d2",
+    "com.example.smartplanner.UI.MainActivity.onCreate#3d403d2392",
+    "com.example.smartplanner.database.DatabaseHelper.onCreate#a826574875",
+    "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+    "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392"
+  ],
+  "findings": {
+    "unreachable_methods": [
+      "com.example.smartplanner.LogAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "com.example.smartplanner.LogAdapter.onCreateViewHolder#9dd8b3fe3b",
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onDeleteClick#d5145ea20e",
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onEditClick#1fd606a3ac",
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onStartTimerClick#e663a86c31",
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onTaskCheckChanged#fbdcad942a",
+      "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "com.example.smartplanner.TaskAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.TaskAdapter.getPosition#9c52825423",
+      "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c",
+      "com.example.smartplanner.TaskAdapter.onCreateViewHolder#1390710802",
+      "com.example.smartplanner.TaskLogGroup.getTimestamp#685632da44",
+      "com.example.smartplanner.TaskLogGroupAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b",
+      "com.example.smartplanner.TaskLogGroupAdapter.onCreateViewHolder#2834aecef8",
+      "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "com.example.smartplanner.TimerActivity.onTick#7e5eb25399",
+      "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+      "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "com.example.smartplanner.UI.AiFragment.onError#62d8c85be5",
+      "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d",
+      "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab",
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.createFragment#36170ab3a6",
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c",
+      "com.example.smartplanner.database.DatabaseHelper.onUpgrade#013581e182",
+      "com.example.smartplanner.model.AiTask.getId#cfa93b54d1",
+      "com.example.smartplanner.model.AiTask.setDescription#e04cf8469c",
+      "com.example.smartplanner.model.AiTask.setDurationMinutes#e90a401e74",
+      "com.example.smartplanner.model.AiTaskRequest.getPrompt#44dba96a6c",
+      "com.example.smartplanner.model.AiTaskRequest.setPrompt#7c9f523148",
+      "com.example.smartplanner.model.AiTaskResponse.getTasks#ba47298a10",
+      "com.example.smartplanner.model.AiTaskResponse.setTasks#492ef5c019",
+      "com.example.smartplanner.model.CozeChatRequest.getBot_id#24ee516aa2",
+      "com.example.smartplanner.model.CozeChatRequest.getQuery#d25a8ef3a2",
+      "com.example.smartplanner.model.CozeChatRequest.getUser#71fa25ca41",
+      "com.example.smartplanner.model.CozeChatRequest.isStream#65c56f0308",
+      "com.example.smartplanner.model.CozeChatRequest.setBot_id#40ec9d95b8",
+      "com.example.smartplanner.model.CozeChatRequest.setQuery#a0866fd93f",
+      "com.example.smartplanner.model.CozeChatRequest.setStream#63e5956bb2",
+      "com.example.smartplanner.model.CozeChatRequest.setUser#071c79704d",
+      "com.example.smartplanner.model.CozeChatResponse$Message.getContent_type#321642ae23",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent#6361a12575",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent_type#1dc5d121ee",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setRole#f0344ca39f",
+      "com.example.smartplanner.model.CozeChatResponse.getCode#d85e434857",
+      "com.example.smartplanner.model.CozeChatResponse.getConversation_id#6fadb7a35b",
+      "com.example.smartplanner.model.CozeChatResponse.getMsg#7303385781",
+      "com.example.smartplanner.model.CozeChatResponse.setCode#83a7e55369",
+      "com.example.smartplanner.model.CozeChatResponse.setConversation_id#e91c884dcd",
+      "com.example.smartplanner.model.CozeChatResponse.setMessages#3f5c1ee309",
+      "com.example.smartplanner.model.CozeChatResponse.setMsg#cb3c9a5ef3",
+      "com.example.smartplanner.model.Statistics.getCategoryDistribution#63a9771e30",
+      "com.example.smartplanner.model.Statistics.getCompletedTasks#71fdc1bdd4",
+      "com.example.smartplanner.model.Statistics.getCompletionRate#82425ab1b2",
+      "com.example.smartplanner.model.Statistics.getDailyCompletionRate#4c7dd6e481",
+      "com.example.smartplanner.model.Statistics.getEndDate#e205ea6fa6",
+      "com.example.smartplanner.model.Statistics.getOverdueTasks#04c16342ca",
+      "com.example.smartplanner.model.Statistics.getStartDate#9068bead5c",
+      "com.example.smartplanner.model.Statistics.getSummary#952859df79",
+      "com.example.smartplanner.model.Statistics.getTotalFocusTime#e1087d8658",
+      "com.example.smartplanner.model.Statistics.getTotalTasks#6016ed7e0f",
+      "com.example.smartplanner.model.Statistics.setCategoryDistribution#5a05416edd",
+      "com.example.smartplanner.model.Statistics.setCompletedTasks#509b10e1de",
+      "com.example.smartplanner.model.Statistics.setCompletionRate#56f13cd364",
+      "com.example.smartplanner.model.Statistics.setDailyCompletionRate#523c003bf7",
+      "com.example.smartplanner.model.Statistics.setEndDate#5efa5c6fbf",
+      "com.example.smartplanner.model.Statistics.setOverdueTasks#05d25402ca",
+      "com.example.smartplanner.model.Statistics.setStartDate#28ffe1b798",
+      "com.example.smartplanner.model.Statistics.setSummary#98df5a3297",
+      "com.example.smartplanner.model.Statistics.setTotalFocusTime#47d9d76e23",
+      "com.example.smartplanner.model.Statistics.setTotalTasks#649b2074a9",
+      "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0",
+      "com.example.smartplanner.model.Task.getCompleteTime#9625f74d4c",
+      "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f",
+      "com.example.smartplanner.model.Task.getDeadline#955c152860",
+      "com.example.smartplanner.model.Task.getDescription#9cb1a1f43d",
+      "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348",
+      "com.example.smartplanner.model.Task.getId#4281cd98df",
+      "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26",
+      "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37",
+      "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef",
+      "com.example.smartplanner.model.Task.getStatus#12389c27c6",
+      "com.example.smartplanner.model.Task.getTags#677de39b11",
+      "com.example.smartplanner.model.Task.getTitle#b5e164d808",
+      "com.example.smartplanner.model.Task.getUserId#9696173d42",
+      "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9",
+      "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d",
+      "com.example.smartplanner.model.Task.setCategory#b1f4074aac",
+      "com.example.smartplanner.model.Task.setCompleteTime#291e428842",
+      "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86",
+      "com.example.smartplanner.model.Task.setDeadline#84e929d6f5",
+      "com.example.smartplanner.model.Task.setDeadline#faa0d0c941",
+      "com.example.smartplanner.model.Task.setDescription#7abf5114d3",
+      "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3",
+      "com.example.smartplanner.model.Task.setId#57aecdebb5",
+      "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344",
+      "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d",
+      "com.example.smartplanner.model.Task.setPriority#736cdf3f06",
+      "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d",
+      "com.example.smartplanner.model.Task.setTags#907c643d6e",
+      "com.example.smartplanner.model.Task.setTitle#5d117013ce",
+      "com.example.smartplanner.model.Task.setUserId#7c822efe4b",
+      "com.example.smartplanner.model.TaskDao.getTasksByUserId#14adec543d",
+      "com.example.smartplanner.model.TaskDao.insertTask#7578d15e30",
+      "com.example.smartplanner.model.TaskDao.updateTask#b2683bc93a",
+      "com.example.smartplanner.model.TaskLog.getId#5245dd16ce",
+      "com.example.smartplanner.model.TaskLog.setId#e4c3a7421c",
+      "com.example.smartplanner.model.TaskLog.setNote#ebd99b6e8a",
+      "com.example.smartplanner.model.TaskLogDao.getLastLogs#7e9b4e4393",
+      "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801",
+      "com.example.smartplanner.service.AiService.onFailure#849c6a6eec",
+      "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "com.example.smartplanner.service.ApiClient.getClient#1f2a581036",
+      "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234",
+      "com.example.smartplanner.service.ShareService.compare#a52deb8977",
+      "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+      "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9",
+      "com.example.smartplanner.service.ShareService.getMimeType#adae1f304f",
+      "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239",
+      "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+      "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+      "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50",
+      "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7",
+      "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "com.example.smartplanner.service.TaskBreakdownCallback.onError#45002e0c65",
+      "com.example.smartplanner.service.TaskBreakdownCallback.onSuccess#b33b6f1aae",
+      "com.example.smartplanner.service.TaskService.TaskAssistantService#e9f0fa6624",
+      "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "com.example.smartplanner.service.TaskService.deleteTask#d3078155d2",
+      "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "com.example.smartplanner.service.TaskService.updateTaskStatus#cd860ede80",
+      "com.example.smartplanner.user.UserService.getUserTasks#f349ec27dc"
+    ],
+    "potentially_unused_methods": [
+      "com.example.smartplanner.LogAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "com.example.smartplanner.LogAdapter.onCreateViewHolder#9dd8b3fe3b",
+      "com.example.smartplanner.TaskAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c",
+      "com.example.smartplanner.TaskAdapter.onCreateViewHolder#1390710802",
+      "com.example.smartplanner.TaskLogGroup.getTimestamp#685632da44",
+      "com.example.smartplanner.TaskLogGroupAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b",
+      "com.example.smartplanner.TaskLogGroupAdapter.onCreateViewHolder#2834aecef8",
+      "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "com.example.smartplanner.TimerActivity.onTick#7e5eb25399",
+      "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+      "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "com.example.smartplanner.UI.AiFragment.onError#62d8c85be5",
+      "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d",
+      "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab",
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.createFragment#36170ab3a6",
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.getItemCount#434f5ee2bf",
+      "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c",
+      "com.example.smartplanner.database.DatabaseHelper.onUpgrade#013581e182",
+      "com.example.smartplanner.model.AiTaskRequest.getPrompt#44dba96a6c",
+      "com.example.smartplanner.model.AiTaskRequest.setPrompt#7c9f523148",
+      "com.example.smartplanner.model.AiTaskResponse.getTasks#ba47298a10",
+      "com.example.smartplanner.model.AiTaskResponse.setTasks#492ef5c019",
+      "com.example.smartplanner.model.CozeChatRequest.getBot_id#24ee516aa2",
+      "com.example.smartplanner.model.CozeChatRequest.getQuery#d25a8ef3a2",
+      "com.example.smartplanner.model.CozeChatRequest.getUser#71fa25ca41",
+      "com.example.smartplanner.model.CozeChatRequest.isStream#65c56f0308",
+      "com.example.smartplanner.model.CozeChatRequest.setBot_id#40ec9d95b8",
+      "com.example.smartplanner.model.CozeChatRequest.setQuery#a0866fd93f",
+      "com.example.smartplanner.model.CozeChatRequest.setStream#63e5956bb2",
+      "com.example.smartplanner.model.CozeChatRequest.setUser#071c79704d",
+      "com.example.smartplanner.model.CozeChatResponse$Message.getContent_type#321642ae23",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent#6361a12575",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent_type#1dc5d121ee",
+      "com.example.smartplanner.model.CozeChatResponse$Message.setRole#f0344ca39f",
+      "com.example.smartplanner.model.CozeChatResponse.getCode#d85e434857",
+      "com.example.smartplanner.model.CozeChatResponse.getConversation_id#6fadb7a35b",
+      "com.example.smartplanner.model.CozeChatResponse.getMsg#7303385781",
+      "com.example.smartplanner.model.CozeChatResponse.setCode#83a7e55369",
+      "com.example.smartplanner.model.CozeChatResponse.setConversation_id#e91c884dcd",
+      "com.example.smartplanner.model.CozeChatResponse.setMessages#3f5c1ee309",
+      "com.example.smartplanner.model.CozeChatResponse.setMsg#cb3c9a5ef3",
+      "com.example.smartplanner.model.Statistics.getDailyCompletionRate#4c7dd6e481",
+      "com.example.smartplanner.model.Statistics.getSummary#952859df79",
+      "com.example.smartplanner.model.Task.getCompleteTime#9625f74d4c",
+      "com.example.smartplanner.model.Task.getDescription#9cb1a1f43d",
+      "com.example.smartplanner.model.Task.getId#4281cd98df",
+      "com.example.smartplanner.model.Task.getTitle#b5e164d808",
+      "com.example.smartplanner.model.Task.setCompleteTime#291e428842",
+      "com.example.smartplanner.model.Task.setDeadline#84e929d6f5",
+      "com.example.smartplanner.model.TaskDao.getTasksByUserId#14adec543d",
+      "com.example.smartplanner.model.TaskDao.insertTask#7578d15e30",
+      "com.example.smartplanner.model.TaskDao.updateTask#b2683bc93a",
+      "com.example.smartplanner.model.TaskLog.getId#5245dd16ce",
+      "com.example.smartplanner.model.TaskLog.setId#e4c3a7421c",
+      "com.example.smartplanner.model.TaskLogDao.getLastLogs#7e9b4e4393",
+      "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801",
+      "com.example.smartplanner.service.AiService.onFailure#849c6a6eec",
+      "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "com.example.smartplanner.service.ApiClient.getClient#1f2a581036",
+      "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234",
+      "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239",
+      "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+      "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+      "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50",
+      "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7",
+      "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "com.example.smartplanner.service.TaskBreakdownCallback.onError#45002e0c65",
+      "com.example.smartplanner.service.TaskBreakdownCallback.onSuccess#b33b6f1aae",
+      "com.example.smartplanner.service.TaskService.TaskAssistantService#e9f0fa6624",
+      "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "com.example.smartplanner.service.TaskService.deleteTask#d3078155d2",
+      "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "com.example.smartplanner.service.TaskService.updateTaskStatus#cd860ede80",
+      "com.example.smartplanner.user.UserService.getUserTasks#f349ec27dc"
+    ],
+    "potentially_unused_classes": [
+      {
+        "class": "com.example.smartplanner.model.CozeChatRequest",
+        "methods_count": 8,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+          "start_line": 17
+        }
+      },
+      {
+        "class": "com.example.smartplanner.service.TaskService",
+        "methods_count": 7,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+          "start_line": 17
+        }
+      },
+      {
+        "class": "com.example.smartplanner.LogAdapter",
+        "methods_count": 3,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\LogAdapter.java",
+          "start_line": 47
+        }
+      },
+      {
+        "class": "com.example.smartplanner.TaskLogGroupAdapter",
+        "methods_count": 3,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+          "start_line": 46
+        }
+      },
+      {
+        "class": "com.example.smartplanner.model.TaskDao",
+        "methods_count": 3,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskDao.java",
+          "start_line": 19
+        }
+      },
+      {
+        "class": "com.example.smartplanner.UI.MainActivity$MainPagerAdapter",
+        "methods_count": 2,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\MainActivity.java",
+          "start_line": 31
+        }
+      },
+      {
+        "class": "com.example.smartplanner.model.AiTaskRequest",
+        "methods_count": 2,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskRequest.java",
+          "start_line": 10
+        }
+      },
+      {
+        "class": "com.example.smartplanner.model.AiTaskResponse",
+        "methods_count": 2,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskResponse.java",
+          "start_line": 8
+        }
+      },
+      {
+        "class": "com.example.smartplanner.service.TaskBreakdownCallback",
+        "methods_count": 2,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskBreakdownCallback.java",
+          "start_line": 7
+        }
+      },
+      {
+        "class": "com.example.smartplanner.service.AiApi",
+        "methods_count": 1,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiApi.java",
+          "start_line": 15
+        }
+      },
+      {
+        "class": "com.example.smartplanner.service.ApiClient",
+        "methods_count": 1,
+        "location": {
+          "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ApiClient.java",
+          "start_line": 14
+        }
+      }
+    ],
+    "file_summary": [
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "methods_total": 8,
+        "methods_potentially_unused": 8,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "methods_total": 7,
+        "methods_potentially_unused": 7,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\LogAdapter.java",
+        "methods_total": 3,
+        "methods_potentially_unused": 3,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskDao.java",
+        "methods_total": 3,
+        "methods_potentially_unused": 3,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskRequest.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 2,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskResponse.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 2,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskBreakdownCallback.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 2,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiApi.java",
+        "methods_total": 1,
+        "methods_potentially_unused": 1,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ApiClient.java",
+        "methods_total": 1,
+        "methods_potentially_unused": 1,
+        "ratio": 1.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+        "methods_total": 4,
+        "methods_potentially_unused": 3,
+        "ratio": 0.75
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "methods_total": 16,
+        "methods_potentially_unused": 11,
+        "ratio": 0.6875
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\MainActivity.java",
+        "methods_total": 3,
+        "methods_potentially_unused": 2,
+        "ratio": 0.6667
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "methods_total": 12,
+        "methods_potentially_unused": 7,
+        "ratio": 0.5833
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "methods_total": 10,
+        "methods_potentially_unused": 5,
+        "ratio": 0.5
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiService.java",
+        "methods_total": 4,
+        "methods_potentially_unused": 2,
+        "ratio": 0.5
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLogDao.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 1,
+        "ratio": 0.5
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\StatisticsService.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 1,
+        "ratio": 0.5
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "methods_total": 6,
+        "methods_potentially_unused": 2,
+        "ratio": 0.3333
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "methods_total": 10,
+        "methods_potentially_unused": 3,
+        "ratio": 0.3
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "methods_total": 11,
+        "methods_potentially_unused": 3,
+        "ratio": 0.2727
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "methods_total": 5,
+        "methods_potentially_unused": 1,
+        "ratio": 0.2
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "methods_total": 31,
+        "methods_potentially_unused": 6,
+        "ratio": 0.1935
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "methods_total": 6,
+        "methods_potentially_unused": 1,
+        "ratio": 0.1667
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "methods_total": 14,
+        "methods_potentially_unused": 2,
+        "ratio": 0.1429
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "methods_total": 9,
+        "methods_potentially_unused": 1,
+        "ratio": 0.1111
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "methods_total": 20,
+        "methods_potentially_unused": 2,
+        "ratio": 0.1
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\ExportFragment.java",
+        "methods_total": 3,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\LogFragment.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "methods_total": 8,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiTaskParserCallback.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\LogService.java",
+        "methods_total": 3,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\LoginActivity.java",
+        "methods_total": 2,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\RegisterActivity.java",
+        "methods_total": 1,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      },
+      {
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "methods_total": 8,
+        "methods_potentially_unused": 0,
+        "ratio": 0.0
+      }
+    ]
+  },
+  "limits": {
+    "note": "结果基于静态调用图与启发式入口点，可能存在误报/漏报。"
+  }
+}

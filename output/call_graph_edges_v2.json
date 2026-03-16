@@ -1,0 +1,1512 @@
+{
+  "schema_version": "v2",
+  "run_id": "0cfa021f6b5e479599c09a9a9585b385",
+  "edges": [
+    {
+      "caller": "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "callee": "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "callee": "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+      "callee": "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c",
+      "callee": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onTaskCheckChanged#fbdcad942a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onEditClick#1fd606a3ac",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onDeleteClick#d5145ea20e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onStartTimerClick#e663a86c31",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+      "callee": "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b",
+      "callee": "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b",
+      "callee": "com.example.smartplanner.TaskLogGroupAdapter$OnGroupClickListener.onClick#1470607d9b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.TimerActivity.pauseTimer#6a61d5179e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.TimerActivity.resetTimer#26184969dd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.TimerActivity.getPickerMillis#de5191d8e6",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+      "callee": "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onTick#7e5eb25399",
+      "callee": "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+      "callee": "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setNote#ebd99b6e8a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+      "callee": "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.TimerActivity.resetTimer#26184969dd",
+      "callee": "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.getActionTime#ddcfb4ffe5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.getNote#11dd4eaa76",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.getActionType#a4f8dde485",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.isChecked#813b1ecc65",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.getDuration#3949114ae0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLog.getTaskId#49dd9f7f04",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+      "callee": "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c",
+      "callee": "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.onFailure#849c6a6eec",
+      "callee": "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+      "callee": "com.example.smartplanner.service.AiTaskParserCallback.onSuccess#50028d4d40",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "callee": "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "callee": "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2",
+      "callee": "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "callee": "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "callee": "com.example.smartplanner.service.ImportExportService.formatDate#5c1d97b807",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "callee": "com.example.smartplanner.service.ImportExportService.escapeCsv#91155d31ad",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+      "callee": "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+      "callee": "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+      "callee": "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+      "callee": "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb",
+      "callee": "com.example.smartplanner.TaskLogGroup.setSubTasks#adabb240e5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb",
+      "callee": "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTimestamp#1c2741121a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "callee": "com.example.smartplanner.service.ShareService.getMimeType#adae1f304f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "callee": "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50",
+      "callee": "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+      "callee": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+      "callee": "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+      "callee": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+      "callee": "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7",
+      "callee": "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7",
+      "callee": "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239",
+      "callee": "com.example.smartplanner.service.ShareService.compare#a52deb8977",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239",
+      "callee": "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setDailyCompletionRate#523c003bf7",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setCategoryDistribution#5a05416edd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setCompletedTasks#509b10e1de",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setSummary#98df5a3297",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setStartDate#28ffe1b798",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setTotalTasks#649b2074a9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setEndDate#5efa5c6fbf",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setCompletionRate#56f13cd364",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setTotalFocusTime#47d9d76e23",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931",
+      "callee": "com.example.smartplanner.model.Statistics.setOverdueTasks#05d25402ca",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getStartDate#9068bead5c",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getEndDate#e205ea6fa6",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getOverdueTasks#04c16342ca",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getTotalFocusTime#e1087d8658",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getTotalTasks#6016ed7e0f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getCategoryDistribution#63a9771e30",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getCompletionRate#82425ab1b2",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+      "callee": "com.example.smartplanner.model.Statistics.getCompletedTasks#71fdc1bdd4",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getTags#677de39b11",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getStatus#12389c27c6",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getUserId#9696173d42",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getDeadline#955c152860",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+      "callee": "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setTitle#5d117013ce",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setDeadline#faa0d0c941",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setId#57aecdebb5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setPriority#736cdf3f06",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setUserId#7c822efe4b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setDescription#7abf5114d3",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setCategory#b1f4074aac",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+      "callee": "com.example.smartplanner.model.Task.setTags#907c643d6e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setTitle#5d117013ce",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setDeadline#faa0d0c941",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setId#57aecdebb5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setPriority#736cdf3f06",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setUserId#7c822efe4b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setDescription#7abf5114d3",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setCategory#b1f4074aac",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708",
+      "callee": "com.example.smartplanner.model.Task.setTags#907c643d6e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getTags#677de39b11",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getStatus#12389c27c6",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getDeadline#955c152860",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.AiTask.getId#cfa93b54d1",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b",
+      "callee": "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+      "callee": "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+      "callee": "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d",
+      "callee": "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483",
+      "callee": "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+      "callee": "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+      "callee": "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+      "callee": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "callee": "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "callee": "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "callee": "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+      "callee": "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "callee": "com.example.smartplanner.model.AiTask.getId#cfa93b54d1",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+      "callee": "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.TaskAdapter.getPosition#9c52825423",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.model.AiTask.setDescription#e04cf8469c",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.model.AiTask.setDurationMinutes#e90a401e74",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+      "callee": "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "callee": "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+      "callee": "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab",
+      "callee": "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+      "callee": "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+      "callee": "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+      "callee": "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+      "callee": "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.onCreateView#1da0be96d2",
+      "callee": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "callee": "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "callee": "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "callee": "com.example.smartplanner.TaskLogGroup.getSubTasks#b6ec27981b",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "callee": "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+      "callee": "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.User.getId#4281cd98df",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6",
+      "callee": "com.example.smartplanner.user.UserService.getAllEmails#a053fe0c12",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.User.setUsername#712985f890",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.UserService.isEmailExists#1b1300f40f",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.model.AiTask.toString#a135813e62",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.UserService.register#4e5f75331e",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.User.setPassword#777dada6a0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+      "callee": "com.example.smartplanner.user.User.setEmail#a374cc5542",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.register#4e5f75331e",
+      "callee": "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.register#4e5f75331e",
+      "callee": "com.example.smartplanner.user.User.getPassword#6a9ca69bef",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.register#4e5f75331e",
+      "callee": "com.example.smartplanner.user.User.getUsername#84d264cf39",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.register#4e5f75331e",
+      "callee": "com.example.smartplanner.user.User.getEmail#d26e936246",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+      "callee": "com.example.smartplanner.user.User.setEmail#a374cc5542",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+      "callee": "com.example.smartplanner.user.User.setId#57aecdebb5",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+      "callee": "com.example.smartplanner.user.User.setUsername#712985f890",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    },
+    {
+      "caller": "com.example.smartplanner.user.UserService.login#4bc8b6f908",
+      "callee": "com.example.smartplanner.user.User.setPassword#777dada6a0",
+      "confidence": 0.5,
+      "evidence": "heuristic"
+    }
+  ]
+}

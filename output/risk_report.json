@@ -1,0 +1,21 @@
+{
+  "global_risks": [],
+  "modules": [
+    {
+      "name": "app",
+      "permissions": [
+        "android.permission.INTERNET"
+      ],
+      "risky_components": [
+        {
+          "name": ".user.LoginActivity",
+          "type": "Activity",
+          "score": 2,
+          "reasons": [
+            "Exported component (Entry Point)"
+          ]
+        }
+      ]
+    }
+  ]
+}

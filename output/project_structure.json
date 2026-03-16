@@ -1,0 +1,2987 @@
+{
+  "call_graph": {
+    "edges": {
+      "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343": [
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+        "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+        "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b"
+      ],
+      "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8": [
+        "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onDeleteClick#d5145ea20e",
+        "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onEditClick#1fd606a3ac",
+        "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onStartTimerClick#e663a86c31",
+        "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onTaskCheckChanged#fbdcad942a",
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+        "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+        "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857",
+        "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b"
+      ],
+      "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd": [
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a"
+      ],
+      "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8"
+      ],
+      "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b": [
+        "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+        "com.example.smartplanner.TaskLogGroupAdapter$OnGroupClickListener.onClick#1470607d9b"
+      ],
+      "com.example.smartplanner.TimerActivity.onCreate#3d403d2392": [
+        "com.example.smartplanner.TimerActivity.pauseTimer#6a61d5179e",
+        "com.example.smartplanner.TimerActivity.resetTimer#26184969dd",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5",
+        "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103"
+      ],
+      "com.example.smartplanner.TimerActivity.onFinish#b29da053c8": [
+        "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+        "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+        "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+        "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+        "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+        "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d"
+      ],
+      "com.example.smartplanner.TimerActivity.onTick#7e5eb25399": [
+        "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103"
+      ],
+      "com.example.smartplanner.TimerActivity.resetTimer#26184969dd": [
+        "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103"
+      ],
+      "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+        "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+        "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+        "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+        "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+        "com.example.smartplanner.model.TaskLog.setNote#ebd99b6e8a",
+        "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d"
+      ],
+      "com.example.smartplanner.TimerActivity.startTimer#b064917bd5": [
+        "com.example.smartplanner.TimerActivity.getPickerMillis#de5191d8e6",
+        "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103",
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+        "com.example.smartplanner.model.TaskLog.setActionTime#853e852633",
+        "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873",
+        "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b",
+        "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685",
+        "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d"
+      ],
+      "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee": [
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10"
+      ],
+      "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483": [
+        "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd"
+      ],
+      "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10": [
+        "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+        "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+        "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+        "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2": [
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+        "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+        "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe": [
+        "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+        "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e": [
+        "com.example.smartplanner.TaskAdapter.getPosition#9c52825423",
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+        "com.example.smartplanner.model.AiTask.setDescription#e04cf8469c",
+        "com.example.smartplanner.model.AiTask.setDurationMinutes#e90a401e74",
+        "com.example.smartplanner.model.AiTask.toString#a135813e62"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0": [
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+        "com.example.smartplanner.model.AiTask.getId#cfa93b54d1"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d": [
+        "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483"
+      ],
+      "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab": [
+        "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857"
+      ],
+      "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886": [
+        "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+        "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd",
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.model.AiTask.toString#a135813e62"
+      ],
+      "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88": [
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483",
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9"
+      ],
+      "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51": [
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+        "com.example.smartplanner.service.LogService.getInstance#4dd5775721"
+      ],
+      "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2": [
+        "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+        "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b"
+      ],
+      "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+        "com.example.smartplanner.service.LogService.getInstance#4dd5775721"
+      ],
+      "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8": [
+        "com.example.smartplanner.TaskLogGroup.getSubTasks#b6ec27981b",
+        "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.service.LogService.getInstance#4dd5775721",
+        "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb"
+      ],
+      "com.example.smartplanner.UI.LogFragment.onCreateView#1da0be96d2": [
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8"
+      ],
+      "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c": [
+        "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd"
+      ],
+      "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4": [
+        "com.example.smartplanner.model.TaskLog.getActionTime#ddcfb4ffe5",
+        "com.example.smartplanner.model.TaskLog.getActionType#a4f8dde485",
+        "com.example.smartplanner.model.TaskLog.getDuration#3949114ae0",
+        "com.example.smartplanner.model.TaskLog.getNote#11dd4eaa76",
+        "com.example.smartplanner.model.TaskLog.getTaskId#49dd9f7f04",
+        "com.example.smartplanner.model.TaskLog.isChecked#813b1ecc65",
+        "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd"
+      ],
+      "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818",
+        "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd",
+        "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68",
+        "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f",
+        "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+        "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65"
+      ],
+      "com.example.smartplanner.service.AiService.onFailure#849c6a6eec": [
+        "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65"
+      ],
+      "com.example.smartplanner.service.AiService.onResponse#828017a41b": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818",
+        "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd",
+        "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68",
+        "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f",
+        "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+        "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65"
+      ],
+      "com.example.smartplanner.service.AiService.parseContent#d85e94873e": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.service.AiTaskParserCallback.onSuccess#50028d4d40"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694": [
+        "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196",
+        "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5",
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+        "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8": [
+        "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196",
+        "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5",
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+        "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2",
+        "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.service.ImportExportService.escapeCsv#91155d31ad",
+        "com.example.smartplanner.service.ImportExportService.formatDate#5c1d97b807",
+        "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19",
+        "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2": [
+        "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19"
+      ],
+      "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68"
+      ],
+      "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62"
+      ],
+      "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb": [
+        "com.example.smartplanner.TaskLogGroup.setSubTasks#adabb240e5",
+        "com.example.smartplanner.TaskLogGroup.setTimestamp#1c2741121a",
+        "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863",
+        "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857"
+      ],
+      "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb": [
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64",
+        "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2",
+        "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd"
+      ],
+      "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239": [
+        "com.example.smartplanner.service.ShareService.compare#a52deb8977",
+        "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105"
+      ],
+      "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783": [
+        "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba"
+      ],
+      "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+        "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9",
+        "com.example.smartplanner.service.ShareService.getMimeType#adae1f304f"
+      ],
+      "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae": [
+        "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba"
+      ],
+      "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50": [
+        "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e",
+        "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9"
+      ],
+      "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7": [
+        "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105",
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba"
+      ],
+      "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931": [
+        "com.example.smartplanner.model.Statistics.setCategoryDistribution#5a05416edd",
+        "com.example.smartplanner.model.Statistics.setCompletedTasks#509b10e1de",
+        "com.example.smartplanner.model.Statistics.setCompletionRate#56f13cd364",
+        "com.example.smartplanner.model.Statistics.setDailyCompletionRate#523c003bf7",
+        "com.example.smartplanner.model.Statistics.setEndDate#5efa5c6fbf",
+        "com.example.smartplanner.model.Statistics.setOverdueTasks#05d25402ca",
+        "com.example.smartplanner.model.Statistics.setStartDate#28ffe1b798",
+        "com.example.smartplanner.model.Statistics.setSummary#98df5a3297",
+        "com.example.smartplanner.model.Statistics.setTotalFocusTime#47d9d76e23",
+        "com.example.smartplanner.model.Statistics.setTotalTasks#649b2074a9",
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.model.Statistics.getCategoryDistribution#63a9771e30",
+        "com.example.smartplanner.model.Statistics.getCompletedTasks#71fdc1bdd4",
+        "com.example.smartplanner.model.Statistics.getCompletionRate#82425ab1b2",
+        "com.example.smartplanner.model.Statistics.getEndDate#e205ea6fa6",
+        "com.example.smartplanner.model.Statistics.getOverdueTasks#04c16342ca",
+        "com.example.smartplanner.model.Statistics.getStartDate#9068bead5c",
+        "com.example.smartplanner.model.Statistics.getTotalFocusTime#e1087d8658",
+        "com.example.smartplanner.model.Statistics.getTotalTasks#6016ed7e0f"
+      ],
+      "com.example.smartplanner.service.TaskService.addTask#a8a371270d": [
+        "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0",
+        "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f",
+        "com.example.smartplanner.model.Task.getDeadline#955c152860",
+        "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348",
+        "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26",
+        "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37",
+        "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef",
+        "com.example.smartplanner.model.Task.getStatus#12389c27c6",
+        "com.example.smartplanner.model.Task.getTags#677de39b11",
+        "com.example.smartplanner.model.Task.getUserId#9696173d42",
+        "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9",
+        "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd"
+      ],
+      "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7": [
+        "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d",
+        "com.example.smartplanner.model.Task.setCategory#b1f4074aac",
+        "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86",
+        "com.example.smartplanner.model.Task.setDeadline#faa0d0c941",
+        "com.example.smartplanner.model.Task.setDescription#7abf5114d3",
+        "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3",
+        "com.example.smartplanner.model.Task.setId#57aecdebb5",
+        "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344",
+        "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d",
+        "com.example.smartplanner.model.Task.setPriority#736cdf3f06",
+        "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d",
+        "com.example.smartplanner.model.Task.setTags#907c643d6e",
+        "com.example.smartplanner.model.Task.setTitle#5d117013ce",
+        "com.example.smartplanner.model.Task.setUserId#7c822efe4b"
+      ],
+      "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708": [
+        "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d",
+        "com.example.smartplanner.model.Task.setCategory#b1f4074aac",
+        "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86",
+        "com.example.smartplanner.model.Task.setDeadline#faa0d0c941",
+        "com.example.smartplanner.model.Task.setDescription#7abf5114d3",
+        "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3",
+        "com.example.smartplanner.model.Task.setId#57aecdebb5",
+        "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344",
+        "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d",
+        "com.example.smartplanner.model.Task.setPriority#736cdf3f06",
+        "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d",
+        "com.example.smartplanner.model.Task.setTags#907c643d6e",
+        "com.example.smartplanner.model.Task.setTitle#5d117013ce",
+        "com.example.smartplanner.model.Task.setUserId#7c822efe4b"
+      ],
+      "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b": [
+        "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54",
+        "com.example.smartplanner.model.AiTask.getDescription#f3c241661a",
+        "com.example.smartplanner.model.AiTask.getId#cfa93b54d1",
+        "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0",
+        "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f",
+        "com.example.smartplanner.model.Task.getDeadline#955c152860",
+        "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348",
+        "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26",
+        "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37",
+        "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef",
+        "com.example.smartplanner.model.Task.getStatus#12389c27c6",
+        "com.example.smartplanner.model.Task.getTags#677de39b11",
+        "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9"
+      ],
+      "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6",
+        "com.example.smartplanner.user.User.getId#4281cd98df",
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908"
+      ],
+      "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6": [
+        "com.example.smartplanner.user.UserService.getAllEmails#a053fe0c12"
+      ],
+      "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392": [
+        "com.example.smartplanner.model.AiTask.toString#a135813e62",
+        "com.example.smartplanner.user.User.setEmail#a374cc5542",
+        "com.example.smartplanner.user.User.setPassword#777dada6a0",
+        "com.example.smartplanner.user.User.setUsername#712985f890",
+        "com.example.smartplanner.user.UserService.isEmailExists#1b1300f40f",
+        "com.example.smartplanner.user.UserService.register#4e5f75331e"
+      ],
+      "com.example.smartplanner.user.UserService.login#4bc8b6f908": [
+        "com.example.smartplanner.user.User.setEmail#a374cc5542",
+        "com.example.smartplanner.user.User.setId#57aecdebb5",
+        "com.example.smartplanner.user.User.setPassword#777dada6a0",
+        "com.example.smartplanner.user.User.setUsername#712985f890"
+      ],
+      "com.example.smartplanner.user.UserService.register#4e5f75331e": [
+        "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd",
+        "com.example.smartplanner.user.User.getEmail#d26e936246",
+        "com.example.smartplanner.user.User.getPassword#6a9ca69bef",
+        "com.example.smartplanner.user.User.getUsername#84d264cf39"
+      ]
+    },
+    "nodes": {
+      "com.example.smartplanner.LogAdapter.getItemCount#434f5ee2bf": {
+        "class_name": "LogAdapter",
+        "end_line": 50,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\LogAdapter.java",
+        "name": "getItemCount",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public int getItemCount() {",
+        "start_line": 47
+      },
+      "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343": {
+        "class_name": "LogAdapter",
+        "end_line": 45,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\LogAdapter.java",
+        "name": "onBindViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public void onBindViewHolder(@NonNull LogViewHolder holder, int position) {",
+        "start_line": 32
+      },
+      "com.example.smartplanner.LogAdapter.onCreateViewHolder#9dd8b3fe3b": {
+        "class_name": "LogAdapter",
+        "end_line": 30,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\LogAdapter.java",
+        "name": "onCreateViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@NonNull @Override public LogViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {",
+        "start_line": 24
+      },
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onDeleteClick#d5145ea20e": {
+        "class_name": "TaskAdapter$OnTaskItemClickListener",
+        "end_line": 26,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onDeleteClick",
+        "package_name": "com.example.smartplanner",
+        "signature": "void onDeleteClick(AiTask task);",
+        "start_line": 26
+      },
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onEditClick#1fd606a3ac": {
+        "class_name": "TaskAdapter$OnTaskItemClickListener",
+        "end_line": 25,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onEditClick",
+        "package_name": "com.example.smartplanner",
+        "signature": "void onEditClick(AiTask task);",
+        "start_line": 25
+      },
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onStartTimerClick#e663a86c31": {
+        "class_name": "TaskAdapter$OnTaskItemClickListener",
+        "end_line": 24,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onStartTimerClick",
+        "package_name": "com.example.smartplanner",
+        "signature": "void onStartTimerClick(AiTask task);",
+        "start_line": 24
+      },
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onTaskCheckChanged#fbdcad942a": {
+        "class_name": "TaskAdapter$OnTaskItemClickListener",
+        "end_line": 27,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onTaskCheckChanged",
+        "package_name": "com.example.smartplanner",
+        "signature": "void onTaskCheckChanged(AiTask task, boolean isChecked);",
+        "start_line": 27
+      },
+      "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8": {
+        "class_name": "TaskAdapter$TaskViewHolder",
+        "end_line": 131,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "bind",
+        "package_name": "com.example.smartplanner",
+        "signature": "public void bind(final AiTask task, final OnTaskItemClickListener listener) {",
+        "start_line": 96
+      },
+      "com.example.smartplanner.TaskAdapter.getItemCount#434f5ee2bf": {
+        "class_name": "TaskAdapter",
+        "end_line": 77,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "getItemCount",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public int getItemCount() {",
+        "start_line": 74
+      },
+      "com.example.smartplanner.TaskAdapter.getPosition#9c52825423": {
+        "class_name": "TaskAdapter",
+        "end_line": 38,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "getPosition",
+        "package_name": "com.example.smartplanner",
+        "signature": "public int getPosition(AiTask task) {",
+        "start_line": 36
+      },
+      "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd": {
+        "class_name": "TaskAdapter",
+        "end_line": 58,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "getTasks",
+        "package_name": "com.example.smartplanner",
+        "signature": "public List<AiTask> getTasks() {",
+        "start_line": 50
+      },
+      "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c": {
+        "class_name": "TaskAdapter",
+        "end_line": 72,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onBindViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public void onBindViewHolder(@NonNull TaskViewHolder holder, int position) {",
+        "start_line": 68
+      },
+      "com.example.smartplanner.TaskAdapter.onCreateViewHolder#1390710802": {
+        "class_name": "TaskAdapter",
+        "end_line": 66,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "onCreateViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@NonNull @Override public TaskViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {",
+        "start_line": 60
+      },
+      "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd": {
+        "class_name": "TaskAdapter",
+        "end_line": 48,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskAdapter.java",
+        "name": "setTasks",
+        "package_name": "com.example.smartplanner",
+        "signature": "public void setTasks(List<AiTask> newTasks) {",
+        "start_line": 40
+      },
+      "com.example.smartplanner.TaskLogGroup.getSubTasks#b6ec27981b": {
+        "class_name": "TaskLogGroup",
+        "end_line": 30,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "getSubTasks",
+        "package_name": "com.example.smartplanner",
+        "signature": "public List<AiTask> getSubTasks() {",
+        "start_line": 28
+      },
+      "com.example.smartplanner.TaskLogGroup.getTimestamp#685632da44": {
+        "class_name": "TaskLogGroup",
+        "end_line": 22,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "getTimestamp",
+        "package_name": "com.example.smartplanner",
+        "signature": "public long getTimestamp() {",
+        "start_line": 20
+      },
+      "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54": {
+        "class_name": "TaskLogGroup",
+        "end_line": 14,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "getTitle",
+        "package_name": "com.example.smartplanner",
+        "signature": "public String getTitle() {",
+        "start_line": 12
+      },
+      "com.example.smartplanner.TaskLogGroup.setSubTasks#adabb240e5": {
+        "class_name": "TaskLogGroup",
+        "end_line": 34,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "setSubTasks",
+        "package_name": "com.example.smartplanner",
+        "signature": "public void setSubTasks(List<AiTask> subTasks) {",
+        "start_line": 32
+      },
+      "com.example.smartplanner.TaskLogGroup.setTimestamp#1c2741121a": {
+        "class_name": "TaskLogGroup",
+        "end_line": 26,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "setTimestamp",
+        "package_name": "com.example.smartplanner",
+        "signature": "public void setTimestamp(long timestamp) {",
+        "start_line": 24
+      },
+      "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863": {
+        "class_name": "TaskLogGroup",
+        "end_line": 18,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroup.java",
+        "name": "setTitle",
+        "package_name": "com.example.smartplanner",
+        "signature": "public void setTitle(String title) {",
+        "start_line": 16
+      },
+      "com.example.smartplanner.TaskLogGroupAdapter$OnGroupClickListener.onClick#1470607d9b": {
+        "class_name": "TaskLogGroupAdapter$OnGroupClickListener",
+        "end_line": 21,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+        "name": "onClick",
+        "package_name": "com.example.smartplanner",
+        "signature": "void onClick(TaskLogGroup group);",
+        "start_line": 21
+      },
+      "com.example.smartplanner.TaskLogGroupAdapter.getItemCount#434f5ee2bf": {
+        "class_name": "TaskLogGroupAdapter",
+        "end_line": 49,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+        "name": "getItemCount",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public int getItemCount() {",
+        "start_line": 46
+      },
+      "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b": {
+        "class_name": "TaskLogGroupAdapter",
+        "end_line": 44,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+        "name": "onBindViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public void onBindViewHolder(@NonNull GroupViewHolder holder, int position) {",
+        "start_line": 37
+      },
+      "com.example.smartplanner.TaskLogGroupAdapter.onCreateViewHolder#2834aecef8": {
+        "class_name": "TaskLogGroupAdapter",
+        "end_line": 35,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TaskLogGroupAdapter.java",
+        "name": "onCreateViewHolder",
+        "package_name": "com.example.smartplanner",
+        "signature": "@NonNull @Override public GroupViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {",
+        "start_line": 29
+      },
+      "com.example.smartplanner.TimerActivity.getPickerMillis#de5191d8e6": {
+        "class_name": "TimerActivity",
+        "end_line": 152,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "getPickerMillis",
+        "package_name": "com.example.smartplanner",
+        "signature": "private long getPickerMillis() {",
+        "start_line": 148
+      },
+      "com.example.smartplanner.TimerActivity.onCreate#3d403d2392": {
+        "class_name": "TimerActivity",
+        "end_line": 69,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "onCreate",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override protected void onCreate(Bundle savedInstanceState) {",
+        "start_line": 28
+      },
+      "com.example.smartplanner.TimerActivity.onDestroy#970e2fe096": {
+        "class_name": "TimerActivity",
+        "end_line": 166,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "onDestroy",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override protected void onDestroy() {",
+        "start_line": 162
+      },
+      "com.example.smartplanner.TimerActivity.onFinish#b29da053c8": {
+        "class_name": "TimerActivity",
+        "end_line": 112,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "onFinish",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public void onFinish() {",
+        "start_line": 89
+      },
+      "com.example.smartplanner.TimerActivity.onTick#7e5eb25399": {
+        "class_name": "TimerActivity",
+        "end_line": 87,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "onTick",
+        "package_name": "com.example.smartplanner",
+        "signature": "@Override public void onTick(long millisUntilFinished) {",
+        "start_line": 83
+      },
+      "com.example.smartplanner.TimerActivity.pauseTimer#6a61d5179e": {
+        "class_name": "TimerActivity",
+        "end_line": 138,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "pauseTimer",
+        "package_name": "com.example.smartplanner",
+        "signature": "private void pauseTimer() {",
+        "start_line": 134
+      },
+      "com.example.smartplanner.TimerActivity.resetTimer#26184969dd": {
+        "class_name": "TimerActivity",
+        "end_line": 146,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "resetTimer",
+        "package_name": "com.example.smartplanner",
+        "signature": "private void resetTimer() {",
+        "start_line": 140
+      },
+      "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77": {
+        "class_name": "TimerActivity",
+        "end_line": 132,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "saveTaskLog",
+        "package_name": "com.example.smartplanner",
+        "signature": "private void saveTaskLog() {",
+        "start_line": 120
+      },
+      "com.example.smartplanner.TimerActivity.startTimer#b064917bd5": {
+        "class_name": "TimerActivity",
+        "end_line": 118,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "startTimer",
+        "package_name": "com.example.smartplanner",
+        "signature": "private void startTimer() {",
+        "start_line": 71
+      },
+      "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103": {
+        "class_name": "TimerActivity",
+        "end_line": 160,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\TimerActivity.java",
+        "name": "updateDisplay",
+        "package_name": "com.example.smartplanner",
+        "signature": "private void updateDisplay(long millis) {",
+        "start_line": 154
+      },
+      "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee": {
+        "class_name": "AiFragment",
+        "end_line": 179,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "confirmEndTaskSession",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void confirmEndTaskSession() {",
+        "start_line": 172
+      },
+      "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483": {
+        "class_name": "AiFragment",
+        "end_line": 133,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "displayAiTasks",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void displayAiTasks(String introduction, List<AiTask> subTasks) {",
+        "start_line": 128
+      },
+      "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10": {
+        "class_name": "AiFragment",
+        "end_line": 197,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "endCurrentTaskSession",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void endCurrentTaskSession() {",
+        "start_line": 181
+      },
+      "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2": {
+        "class_name": "AiFragment",
+        "end_line": 76,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onCreateView",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Nullable @Override public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {",
+        "start_line": 47
+      },
+      "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe": {
+        "class_name": "AiFragment",
+        "end_line": 268,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onDeleteClick",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onDeleteClick(AiTask task) {",
+        "start_line": 253
+      },
+      "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e": {
+        "class_name": "AiFragment",
+        "end_line": 251,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onEditClick",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onEditClick(AiTask task) {",
+        "start_line": 212
+      },
+      "com.example.smartplanner.UI.AiFragment.onError#62d8c85be5": {
+        "class_name": "AiFragment",
+        "end_line": 116,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onError",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onError(String error) {",
+        "start_line": 107
+      },
+      "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0": {
+        "class_name": "AiFragment",
+        "end_line": 210,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onStartTimerClick",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onStartTimerClick(AiTask task) {",
+        "start_line": 201
+      },
+      "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d": {
+        "class_name": "AiFragment",
+        "end_line": 105,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onSuccess",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onSuccess(String introduction, List<AiTask> subTasks) {",
+        "start_line": 98
+      },
+      "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab": {
+        "class_name": "AiFragment",
+        "end_line": 273,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "onTaskCheckChanged",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public void onTaskCheckChanged(AiTask task, boolean isChecked) {",
+        "start_line": 270
+      },
+      "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886": {
+        "class_name": "AiFragment",
+        "end_line": 169,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "showAddSubTaskDialog",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void showAddSubTaskDialog() {",
+        "start_line": 135
+      },
+      "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88": {
+        "class_name": "AiFragment",
+        "end_line": 124,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\AiFragment.java",
+        "name": "showAiTaskDialog",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void showAiTaskDialog() {",
+        "start_line": 78
+      },
+      "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51": {
+        "class_name": "ExportFragment",
+        "end_line": 67,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\ExportFragment.java",
+        "name": "exportData",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void exportData() {",
+        "start_line": 47
+      },
+      "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2": {
+        "class_name": "ExportFragment",
+        "end_line": 45,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\ExportFragment.java",
+        "name": "onCreateView",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Nullable @Override public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {",
+        "start_line": 32
+      },
+      "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b": {
+        "class_name": "ExportFragment",
+        "end_line": 91,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\ExportFragment.java",
+        "name": "shareData",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void shareData() {",
+        "start_line": 70
+      },
+      "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8": {
+        "class_name": "LogFragment",
+        "end_line": 62,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\LogFragment.java",
+        "name": "loadLogs",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "private void loadLogs() {",
+        "start_line": 41
+      },
+      "com.example.smartplanner.UI.LogFragment.onCreateView#1da0be96d2": {
+        "class_name": "LogFragment",
+        "end_line": 39,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\LogFragment.java",
+        "name": "onCreateView",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Nullable @Override public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {",
+        "start_line": 27
+      },
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.createFragment#36170ab3a6": {
+        "class_name": "MainActivity$MainPagerAdapter",
+        "end_line": 40,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\MainActivity.java",
+        "name": "createFragment",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@NonNull @Override public Fragment createFragment(int position) {",
+        "start_line": 31
+      },
+      "com.example.smartplanner.UI.MainActivity$MainPagerAdapter.getItemCount#434f5ee2bf": {
+        "class_name": "MainActivity$MainPagerAdapter",
+        "end_line": 45,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\MainActivity.java",
+        "name": "getItemCount",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override public int getItemCount() {",
+        "start_line": 42
+      },
+      "com.example.smartplanner.UI.MainActivity.onCreate#3d403d2392": {
+        "class_name": "MainActivity",
+        "end_line": 24,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\UI\\MainActivity.java",
+        "name": "onCreate",
+        "package_name": "com.example.smartplanner.UI",
+        "signature": "@Override protected void onCreate(Bundle savedInstanceState) {",
+        "start_line": 17
+      },
+      "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196": {
+        "class_name": "DatabaseHelper",
+        "end_line": 208,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "getLogsBetween",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "public List<Map<String, Object>> getLogsBetween(long startTimeMillis, long endTimeMillis) {",
+        "start_line": 179
+      },
+      "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5": {
+        "class_name": "DatabaseHelper",
+        "end_line": 176,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "getTasksBetween",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "public List<Map<String, Object>> getTasksBetween(long startTimeMillis, long endTimeMillis) {",
+        "start_line": 139
+      },
+      "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c": {
+        "class_name": "DatabaseHelper",
+        "end_line": 136,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "insertLastTaskSnapshot",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "public long insertLastTaskSnapshot(String taskListJson) {",
+        "start_line": 130
+      },
+      "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4": {
+        "class_name": "DatabaseHelper",
+        "end_line": 127,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "insertTaskLog",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "public long insertTaskLog(TaskLog log) {",
+        "start_line": 117
+      },
+      "com.example.smartplanner.database.DatabaseHelper.onCreate#a826574875": {
+        "class_name": "DatabaseHelper",
+        "end_line": 107,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "onCreate",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "@Override public void onCreate(SQLiteDatabase db) {",
+        "start_line": 101
+      },
+      "com.example.smartplanner.database.DatabaseHelper.onUpgrade#013581e182": {
+        "class_name": "DatabaseHelper",
+        "end_line": 114,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\database\\DatabaseHelper.java",
+        "name": "onUpgrade",
+        "package_name": "com.example.smartplanner.database",
+        "signature": "@Override public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {",
+        "start_line": 109
+      },
+      "com.example.smartplanner.model.AiTask.getDescription#f3c241661a": {
+        "class_name": "AiTask",
+        "end_line": 37,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "getDescription",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getDescription() {",
+        "start_line": 35
+      },
+      "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64": {
+        "class_name": "AiTask",
+        "end_line": 55,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "getDurationMinutes",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getDurationMinutes() {",
+        "start_line": 53
+      },
+      "com.example.smartplanner.model.AiTask.getId#cfa93b54d1": {
+        "class_name": "AiTask",
+        "end_line": 33,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "getId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getId() {",
+        "start_line": 31
+      },
+      "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2": {
+        "class_name": "AiTask",
+        "end_line": 67,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "isCompleted",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public boolean isCompleted() {",
+        "start_line": 65
+      },
+      "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857": {
+        "class_name": "AiTask",
+        "end_line": 71,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "setCompleted",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCompleted(boolean completed) {",
+        "start_line": 69
+      },
+      "com.example.smartplanner.model.AiTask.setDescription#e04cf8469c": {
+        "class_name": "AiTask",
+        "end_line": 43,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "setDescription",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDescription(String description) {",
+        "start_line": 39
+      },
+      "com.example.smartplanner.model.AiTask.setDurationMinutes#e90a401e74": {
+        "class_name": "AiTask",
+        "end_line": 63,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "setDurationMinutes",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDurationMinutes(int durationMinutes) {",
+        "start_line": 57
+      },
+      "com.example.smartplanner.model.AiTask.toString#a135813e62": {
+        "class_name": "AiTask",
+        "end_line": 81,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTask.java",
+        "name": "toString",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Override public String toString() {",
+        "start_line": 73
+      },
+      "com.example.smartplanner.model.AiTaskRequest.getPrompt#44dba96a6c": {
+        "class_name": "AiTaskRequest",
+        "end_line": 12,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskRequest.java",
+        "name": "getPrompt",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getPrompt() {",
+        "start_line": 10
+      },
+      "com.example.smartplanner.model.AiTaskRequest.setPrompt#7c9f523148": {
+        "class_name": "AiTaskRequest",
+        "end_line": 16,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskRequest.java",
+        "name": "setPrompt",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setPrompt(String prompt) {",
+        "start_line": 14
+      },
+      "com.example.smartplanner.model.AiTaskResponse.getTasks#ba47298a10": {
+        "class_name": "AiTaskResponse",
+        "end_line": 10,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskResponse.java",
+        "name": "getTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public List<String> getTasks() {",
+        "start_line": 8
+      },
+      "com.example.smartplanner.model.AiTaskResponse.setTasks#492ef5c019": {
+        "class_name": "AiTaskResponse",
+        "end_line": 14,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\AiTaskResponse.java",
+        "name": "setTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTasks(List<String> tasks) {",
+        "start_line": 12
+      },
+      "com.example.smartplanner.model.CozeChatRequest.getBot_id#24ee516aa2": {
+        "class_name": "CozeChatRequest",
+        "end_line": 19,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "getBot_id",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getBot_id() {",
+        "start_line": 17
+      },
+      "com.example.smartplanner.model.CozeChatRequest.getQuery#d25a8ef3a2": {
+        "class_name": "CozeChatRequest",
+        "end_line": 35,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "getQuery",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getQuery() {",
+        "start_line": 33
+      },
+      "com.example.smartplanner.model.CozeChatRequest.getUser#71fa25ca41": {
+        "class_name": "CozeChatRequest",
+        "end_line": 27,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "getUser",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getUser() {",
+        "start_line": 25
+      },
+      "com.example.smartplanner.model.CozeChatRequest.isStream#65c56f0308": {
+        "class_name": "CozeChatRequest",
+        "end_line": 43,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "isStream",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public boolean isStream() {",
+        "start_line": 41
+      },
+      "com.example.smartplanner.model.CozeChatRequest.setBot_id#40ec9d95b8": {
+        "class_name": "CozeChatRequest",
+        "end_line": 23,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "setBot_id",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setBot_id(String bot_id) {",
+        "start_line": 21
+      },
+      "com.example.smartplanner.model.CozeChatRequest.setQuery#a0866fd93f": {
+        "class_name": "CozeChatRequest",
+        "end_line": 39,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "setQuery",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setQuery(String query) {",
+        "start_line": 37
+      },
+      "com.example.smartplanner.model.CozeChatRequest.setStream#63e5956bb2": {
+        "class_name": "CozeChatRequest",
+        "end_line": 47,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "setStream",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setStream(boolean stream) {",
+        "start_line": 45
+      },
+      "com.example.smartplanner.model.CozeChatRequest.setUser#071c79704d": {
+        "class_name": "CozeChatRequest",
+        "end_line": 31,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatRequest.java",
+        "name": "setUser",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setUser(String user) {",
+        "start_line": 29
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 69,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getContent",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getContent() {",
+        "start_line": 67
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.getContent_type#321642ae23": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 77,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getContent_type",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getContent_type() {",
+        "start_line": 75
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 53,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getRole",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getRole() {",
+        "start_line": 51
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 61,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getType",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getType() {",
+        "start_line": 59
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent#6361a12575": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 73,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setContent",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setContent(String content) {",
+        "start_line": 71
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.setContent_type#1dc5d121ee": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 81,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setContent_type",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setContent_type(String content_type) {",
+        "start_line": 79
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.setRole#f0344ca39f": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 57,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setRole",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setRole(String role) {",
+        "start_line": 55
+      },
+      "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e": {
+        "class_name": "CozeChatResponse$Message",
+        "end_line": 65,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setType",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setType(String type) {",
+        "start_line": 63
+      },
+      "com.example.smartplanner.model.CozeChatResponse.getCode#d85e434857": {
+        "class_name": "CozeChatResponse",
+        "end_line": 30,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getCode",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getCode() {",
+        "start_line": 28
+      },
+      "com.example.smartplanner.model.CozeChatResponse.getConversation_id#6fadb7a35b": {
+        "class_name": "CozeChatResponse",
+        "end_line": 22,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getConversation_id",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getConversation_id() {",
+        "start_line": 20
+      },
+      "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f": {
+        "class_name": "CozeChatResponse",
+        "end_line": 14,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getMessages",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public List<Message> getMessages() {",
+        "start_line": 12
+      },
+      "com.example.smartplanner.model.CozeChatResponse.getMsg#7303385781": {
+        "class_name": "CozeChatResponse",
+        "end_line": 38,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "getMsg",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getMsg() {",
+        "start_line": 36
+      },
+      "com.example.smartplanner.model.CozeChatResponse.setCode#83a7e55369": {
+        "class_name": "CozeChatResponse",
+        "end_line": 34,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setCode",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCode(int code) {",
+        "start_line": 32
+      },
+      "com.example.smartplanner.model.CozeChatResponse.setConversation_id#e91c884dcd": {
+        "class_name": "CozeChatResponse",
+        "end_line": 26,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setConversation_id",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setConversation_id(String conversation_id) {",
+        "start_line": 24
+      },
+      "com.example.smartplanner.model.CozeChatResponse.setMessages#3f5c1ee309": {
+        "class_name": "CozeChatResponse",
+        "end_line": 18,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setMessages",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setMessages(List<Message> messages) {",
+        "start_line": 16
+      },
+      "com.example.smartplanner.model.CozeChatResponse.setMsg#cb3c9a5ef3": {
+        "class_name": "CozeChatResponse",
+        "end_line": 42,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\CozeChatResponse.java",
+        "name": "setMsg",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setMsg(String msg) {",
+        "start_line": 40
+      },
+      "com.example.smartplanner.model.Statistics.getCategoryDistribution#63a9771e30": {
+        "class_name": "Statistics",
+        "end_line": 40,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getCategoryDistribution",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public Map<String, Integer> getCategoryDistribution() { return categoryDistribution; }",
+        "start_line": 40
+      },
+      "com.example.smartplanner.model.Statistics.getCompletedTasks#71fdc1bdd4": {
+        "class_name": "Statistics",
+        "end_line": 28,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getCompletedTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getCompletedTasks() { return completedTasks; }",
+        "start_line": 28
+      },
+      "com.example.smartplanner.model.Statistics.getCompletionRate#82425ab1b2": {
+        "class_name": "Statistics",
+        "end_line": 34,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getCompletionRate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public double getCompletionRate() { return completionRate; }",
+        "start_line": 34
+      },
+      "com.example.smartplanner.model.Statistics.getDailyCompletionRate#4c7dd6e481": {
+        "class_name": "Statistics",
+        "end_line": 45,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getDailyCompletionRate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public Map<String, Double> getDailyCompletionRate() { return dailyCompletionRate; }",
+        "start_line": 45
+      },
+      "com.example.smartplanner.model.Statistics.getEndDate#e205ea6fa6": {
+        "class_name": "Statistics",
+        "end_line": 22,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getEndDate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public Date getEndDate() { return endDate; }",
+        "start_line": 22
+      },
+      "com.example.smartplanner.model.Statistics.getOverdueTasks#04c16342ca": {
+        "class_name": "Statistics",
+        "end_line": 31,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getOverdueTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getOverdueTasks() { return overdueTasks; }",
+        "start_line": 31
+      },
+      "com.example.smartplanner.model.Statistics.getStartDate#9068bead5c": {
+        "class_name": "Statistics",
+        "end_line": 19,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getStartDate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public Date getStartDate() { return startDate; }",
+        "start_line": 19
+      },
+      "com.example.smartplanner.model.Statistics.getSummary#952859df79": {
+        "class_name": "Statistics",
+        "end_line": 50,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getSummary",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getSummary() { return summary; }",
+        "start_line": 50
+      },
+      "com.example.smartplanner.model.Statistics.getTotalFocusTime#e1087d8658": {
+        "class_name": "Statistics",
+        "end_line": 37,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getTotalFocusTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getTotalFocusTime() { return totalFocusTime; }",
+        "start_line": 37
+      },
+      "com.example.smartplanner.model.Statistics.getTotalTasks#6016ed7e0f": {
+        "class_name": "Statistics",
+        "end_line": 25,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "getTotalTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getTotalTasks() { return totalTasks; }",
+        "start_line": 25
+      },
+      "com.example.smartplanner.model.Statistics.setCategoryDistribution#5a05416edd": {
+        "class_name": "Statistics",
+        "end_line": 43,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setCategoryDistribution",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCategoryDistribution(Map<String, Integer> categoryDistribution) {",
+        "start_line": 41
+      },
+      "com.example.smartplanner.model.Statistics.setCompletedTasks#509b10e1de": {
+        "class_name": "Statistics",
+        "end_line": 29,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setCompletedTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCompletedTasks(int completedTasks) { this.completedTasks = completedTasks; }",
+        "start_line": 29
+      },
+      "com.example.smartplanner.model.Statistics.setCompletionRate#56f13cd364": {
+        "class_name": "Statistics",
+        "end_line": 35,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setCompletionRate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCompletionRate(double completionRate) { this.completionRate = completionRate; }",
+        "start_line": 35
+      },
+      "com.example.smartplanner.model.Statistics.setDailyCompletionRate#523c003bf7": {
+        "class_name": "Statistics",
+        "end_line": 48,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setDailyCompletionRate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDailyCompletionRate(Map<String, Double> dailyCompletionRate) {",
+        "start_line": 46
+      },
+      "com.example.smartplanner.model.Statistics.setEndDate#5efa5c6fbf": {
+        "class_name": "Statistics",
+        "end_line": 23,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setEndDate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setEndDate(Date endDate) { this.endDate = endDate; }",
+        "start_line": 23
+      },
+      "com.example.smartplanner.model.Statistics.setOverdueTasks#05d25402ca": {
+        "class_name": "Statistics",
+        "end_line": 32,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setOverdueTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setOverdueTasks(int overdueTasks) { this.overdueTasks = overdueTasks; }",
+        "start_line": 32
+      },
+      "com.example.smartplanner.model.Statistics.setStartDate#28ffe1b798": {
+        "class_name": "Statistics",
+        "end_line": 20,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setStartDate",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setStartDate(Date startDate) { this.startDate = startDate; }",
+        "start_line": 20
+      },
+      "com.example.smartplanner.model.Statistics.setSummary#98df5a3297": {
+        "class_name": "Statistics",
+        "end_line": 51,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setSummary",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setSummary(String summary) { this.summary = summary; }",
+        "start_line": 51
+      },
+      "com.example.smartplanner.model.Statistics.setTotalFocusTime#47d9d76e23": {
+        "class_name": "Statistics",
+        "end_line": 38,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setTotalFocusTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTotalFocusTime(int totalFocusTime) { this.totalFocusTime = totalFocusTime; }",
+        "start_line": 38
+      },
+      "com.example.smartplanner.model.Statistics.setTotalTasks#649b2074a9": {
+        "class_name": "Statistics",
+        "end_line": 26,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Statistics.java",
+        "name": "setTotalTasks",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTotalTasks(int totalTasks) { this.totalTasks = totalTasks; }",
+        "start_line": 26
+      },
+      "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0": {
+        "class_name": "Task",
+        "end_line": 127,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getCategory",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getCategory() { return category; }",
+        "start_line": 127
+      },
+      "com.example.smartplanner.model.Task.getCompleteTime#9625f74d4c": {
+        "class_name": "Task",
+        "end_line": 109,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getCompleteTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public long getCompleteTime() { return completeTime; }",
+        "start_line": 109
+      },
+      "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f": {
+        "class_name": "Task",
+        "end_line": 105,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getCreateTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public long getCreateTime() { return createTime; }",
+        "start_line": 105
+      },
+      "com.example.smartplanner.model.Task.getDeadline#955c152860": {
+        "class_name": "Task",
+        "end_line": 99,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getDeadline",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public long getDeadline() { return deadline; }",
+        "start_line": 99
+      },
+      "com.example.smartplanner.model.Task.getDescription#9cb1a1f43d": {
+        "class_name": "Task",
+        "end_line": 96,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getDescription",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getDescription() { return description; }",
+        "start_line": 96
+      },
+      "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348": {
+        "class_name": "Task",
+        "end_line": 130,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getEstimatedMinutes",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getEstimatedMinutes() { return estimatedMinutes; }",
+        "start_line": 130
+      },
+      "com.example.smartplanner.model.Task.getId#4281cd98df": {
+        "class_name": "Task",
+        "end_line": 87,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getId() { return id; }",
+        "start_line": 87
+      },
+      "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26": {
+        "class_name": "Task",
+        "end_line": 139,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getOriginalGoal",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getOriginalGoal() { return originalGoal; }",
+        "start_line": 139
+      },
+      "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37": {
+        "class_name": "Task",
+        "end_line": 112,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getParentTaskId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getParentTaskId() { return parentTaskId; }",
+        "start_line": 112
+      },
+      "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef": {
+        "class_name": "Task",
+        "end_line": 124,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getPriority",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getPriority() { return priority; }",
+        "start_line": 124
+      },
+      "com.example.smartplanner.model.Task.getStatus#12389c27c6": {
+        "class_name": "Task",
+        "end_line": 115,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getStatus",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getStatus() { return status; }",
+        "start_line": 115
+      },
+      "com.example.smartplanner.model.Task.getTags#677de39b11": {
+        "class_name": "Task",
+        "end_line": 133,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getTags",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getTags() { return tags; }",
+        "start_line": 133
+      },
+      "com.example.smartplanner.model.Task.getTitle#b5e164d808": {
+        "class_name": "Task",
+        "end_line": 93,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getTitle",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getTitle() { return title; }",
+        "start_line": 93
+      },
+      "com.example.smartplanner.model.Task.getUserId#9696173d42": {
+        "class_name": "Task",
+        "end_line": 90,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "getUserId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getUserId() { return userId; }",
+        "start_line": 90
+      },
+      "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9": {
+        "class_name": "Task",
+        "end_line": 136,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "isAiGenerated",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public boolean isAiGenerated() { return isAiGenerated; }",
+        "start_line": 136
+      },
+      "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d": {
+        "class_name": "Task",
+        "end_line": 137,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setAiGenerated",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setAiGenerated(boolean aiGenerated) { isAiGenerated = aiGenerated; }",
+        "start_line": 137
+      },
+      "com.example.smartplanner.model.Task.setCategory#b1f4074aac": {
+        "class_name": "Task",
+        "end_line": 128,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setCategory",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCategory(String category) { this.category = category; }",
+        "start_line": 128
+      },
+      "com.example.smartplanner.model.Task.setCompleteTime#291e428842": {
+        "class_name": "Task",
+        "end_line": 110,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setCompleteTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCompleteTime(long completeTime) { this.completeTime = completeTime; }",
+        "start_line": 110
+      },
+      "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86": {
+        "class_name": "Task",
+        "end_line": 106,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setCreateTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setCreateTime(long createTime) { this.createTime = createTime; }",
+        "start_line": 106
+      },
+      "com.example.smartplanner.model.Task.setDeadline#84e929d6f5": {
+        "class_name": "Task",
+        "end_line": 103,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setDeadline",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDeadline(java.util.Date date) {",
+        "start_line": 101
+      },
+      "com.example.smartplanner.model.Task.setDeadline#faa0d0c941": {
+        "class_name": "Task",
+        "end_line": 100,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setDeadline",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDeadline(long deadline) { this.deadline = deadline; }",
+        "start_line": 100
+      },
+      "com.example.smartplanner.model.Task.setDescription#7abf5114d3": {
+        "class_name": "Task",
+        "end_line": 97,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setDescription",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDescription(String description) { this.description = description; }",
+        "start_line": 97
+      },
+      "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3": {
+        "class_name": "Task",
+        "end_line": 131,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setEstimatedMinutes",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setEstimatedMinutes(int estimatedMinutes) { this.estimatedMinutes = estimatedMinutes; }",
+        "start_line": 131
+      },
+      "com.example.smartplanner.model.Task.setId#57aecdebb5": {
+        "class_name": "Task",
+        "end_line": 88,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setId(int id) { this.id = id; }",
+        "start_line": 88
+      },
+      "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344": {
+        "class_name": "Task",
+        "end_line": 140,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setOriginalGoal",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setOriginalGoal(String originalGoal) { this.originalGoal = originalGoal; }",
+        "start_line": 140
+      },
+      "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d": {
+        "class_name": "Task",
+        "end_line": 113,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setParentTaskId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setParentTaskId(int parentTaskId) { this.parentTaskId = parentTaskId; }",
+        "start_line": 113
+      },
+      "com.example.smartplanner.model.Task.setPriority#736cdf3f06": {
+        "class_name": "Task",
+        "end_line": 125,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setPriority",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setPriority(int priority) { this.priority = priority; }",
+        "start_line": 125
+      },
+      "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d": {
+        "class_name": "Task",
+        "end_line": 122,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setStatus",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setStatus(int status) {",
+        "start_line": 116
+      },
+      "com.example.smartplanner.model.Task.setTags#907c643d6e": {
+        "class_name": "Task",
+        "end_line": 134,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setTags",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTags(String tags) { this.tags = tags; }",
+        "start_line": 134
+      },
+      "com.example.smartplanner.model.Task.setTitle#5d117013ce": {
+        "class_name": "Task",
+        "end_line": 94,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setTitle",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTitle(String title) { this.title = title; }",
+        "start_line": 94
+      },
+      "com.example.smartplanner.model.Task.setUserId#7c822efe4b": {
+        "class_name": "Task",
+        "end_line": 91,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\Task.java",
+        "name": "setUserId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setUserId(int userId) { this.userId = userId; }",
+        "start_line": 91
+      },
+      "com.example.smartplanner.model.TaskDao.getTasksByUserId#14adec543d": {
+        "class_name": "TaskDao",
+        "end_line": 20,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskDao.java",
+        "name": "getTasksByUserId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Update @Query(\"SELECT * FROM tasks WHERE userId = :userId ORDER BY ddl\")",
+        "start_line": 19
+      },
+      "com.example.smartplanner.model.TaskDao.insertTask#7578d15e30": {
+        "class_name": "TaskDao",
+        "end_line": 14,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskDao.java",
+        "name": "insertTask",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Dao @Insert long insertTask(Task task);",
+        "start_line": 13
+      },
+      "com.example.smartplanner.model.TaskDao.updateTask#b2683bc93a": {
+        "class_name": "TaskDao",
+        "end_line": 17,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskDao.java",
+        "name": "updateTask",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Insert @Update void updateTask(Task task);",
+        "start_line": 16
+      },
+      "com.example.smartplanner.model.TaskLog.getActionTime#ddcfb4ffe5": {
+        "class_name": "TaskLog",
+        "end_line": 53,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getActionTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public long getActionTime() {",
+        "start_line": 51
+      },
+      "com.example.smartplanner.model.TaskLog.getActionType#a4f8dde485": {
+        "class_name": "TaskLog",
+        "end_line": 45,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getActionType",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getActionType() {",
+        "start_line": 43
+      },
+      "com.example.smartplanner.model.TaskLog.getDuration#3949114ae0": {
+        "class_name": "TaskLog",
+        "end_line": 69,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getDuration",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getDuration() {",
+        "start_line": 67
+      },
+      "com.example.smartplanner.model.TaskLog.getId#5245dd16ce": {
+        "class_name": "TaskLog",
+        "end_line": 28,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getId() {",
+        "start_line": 26
+      },
+      "com.example.smartplanner.model.TaskLog.getNote#11dd4eaa76": {
+        "class_name": "TaskLog",
+        "end_line": 61,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getNote",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public String getNote() {",
+        "start_line": 59
+      },
+      "com.example.smartplanner.model.TaskLog.getTaskId#49dd9f7f04": {
+        "class_name": "TaskLog",
+        "end_line": 36,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "getTaskId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public int getTaskId() {",
+        "start_line": 34
+      },
+      "com.example.smartplanner.model.TaskLog.isChecked#813b1ecc65": {
+        "class_name": "TaskLog",
+        "end_line": 77,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "isChecked",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public boolean isChecked() {",
+        "start_line": 75
+      },
+      "com.example.smartplanner.model.TaskLog.setActionTime#853e852633": {
+        "class_name": "TaskLog",
+        "end_line": 57,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setActionTime",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setActionTime(long actionTime) {",
+        "start_line": 55
+      },
+      "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873": {
+        "class_name": "TaskLog",
+        "end_line": 49,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setActionType",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setActionType(String actionType) {",
+        "start_line": 47
+      },
+      "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b": {
+        "class_name": "TaskLog",
+        "end_line": 81,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setChecked",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setChecked(boolean checked) {",
+        "start_line": 79
+      },
+      "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685": {
+        "class_name": "TaskLog",
+        "end_line": 73,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setDuration",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setDuration(int duration) {",
+        "start_line": 71
+      },
+      "com.example.smartplanner.model.TaskLog.setId#e4c3a7421c": {
+        "class_name": "TaskLog",
+        "end_line": 32,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setId(int id) {",
+        "start_line": 30
+      },
+      "com.example.smartplanner.model.TaskLog.setNote#ebd99b6e8a": {
+        "class_name": "TaskLog",
+        "end_line": 65,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setNote",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setNote(String note) {",
+        "start_line": 63
+      },
+      "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d": {
+        "class_name": "TaskLog",
+        "end_line": 41,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLog.java",
+        "name": "setTaskId",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "public void setTaskId(int taskId) {",
+        "start_line": 39
+      },
+      "com.example.smartplanner.model.TaskLogDao.getLastLogs#7e9b4e4393": {
+        "class_name": "TaskLogDao",
+        "end_line": 16,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLogDao.java",
+        "name": "getLastLogs",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Insert LiveData<List<TaskLog>> getLastLogs(int userId);",
+        "start_line": 16
+      },
+      "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd": {
+        "class_name": "TaskLogDao",
+        "end_line": 14,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\model\\TaskLogDao.java",
+        "name": "insert",
+        "package_name": "com.example.smartplanner.model",
+        "signature": "@Dao @Insert void insert(TaskLog log);",
+        "start_line": 13
+      },
+      "com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801": {
+        "class_name": "AiApi",
+        "end_line": 19,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiApi.java",
+        "name": "getTaskBreakdown",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "@POST(\"open_api/v2/chat\")",
+        "start_line": 15
+      },
+      "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9": {
+        "class_name": "AiService",
+        "end_line": 55,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiService.java",
+        "name": "getTaskBreakdown",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void getTaskBreakdown(String goal, final AiTaskParserCallback callback) {",
+        "start_line": 27
+      },
+      "com.example.smartplanner.service.AiService.onFailure#849c6a6eec": {
+        "class_name": "AiService",
+        "end_line": 53,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiService.java",
+        "name": "onFailure",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "@Override public void onFailure(Call<CozeChatResponse> call, Throwable t) {",
+        "start_line": 50
+      },
+      "com.example.smartplanner.service.AiService.onResponse#828017a41b": {
+        "class_name": "AiService",
+        "end_line": 48,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiService.java",
+        "name": "onResponse",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "@Override public void onResponse(Call<CozeChatResponse> call, Response<CozeChatResponse> response) {",
+        "start_line": 32
+      },
+      "com.example.smartplanner.service.AiService.parseContent#d85e94873e": {
+        "class_name": "AiService",
+        "end_line": 97,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiService.java",
+        "name": "parseContent",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private void parseContent(String content, final AiTaskParserCallback callback) {",
+        "start_line": 57
+      },
+      "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65": {
+        "class_name": "AiTaskParserCallback",
+        "end_line": 9,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiTaskParserCallback.java",
+        "name": "onError",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "void onError(String error);",
+        "start_line": 9
+      },
+      "com.example.smartplanner.service.AiTaskParserCallback.onSuccess#50028d4d40": {
+        "class_name": "AiTaskParserCallback",
+        "end_line": 8,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\AiTaskParserCallback.java",
+        "name": "onSuccess",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "void onSuccess(String introduction, List<AiTask> tasks);",
+        "start_line": 8
+      },
+      "com.example.smartplanner.service.ApiClient.getClient#1f2a581036": {
+        "class_name": "ApiClient",
+        "end_line": 35,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ApiClient.java",
+        "name": "getClient",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public static AiApi getClient() {",
+        "start_line": 14
+      },
+      "com.example.smartplanner.service.ImportExportService.escapeCsv#91155d31ad": {
+        "class_name": "ImportExportService",
+        "end_line": 260,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "escapeCsv",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private String escapeCsv(String value) {",
+        "start_line": 254
+      },
+      "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694": {
+        "class_name": "ImportExportService",
+        "end_line": 83,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "exportAllData",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean exportAllData(Date startDate, Date endDate) {",
+        "start_line": 62
+      },
+      "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8": {
+        "class_name": "ImportExportService",
+        "end_line": 120,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "exportAndShareAllFormats",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public List<File> exportAndShareAllFormats(Date startDate, Date endDate) {",
+        "start_line": 88
+      },
+      "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5": {
+        "class_name": "ImportExportService",
+        "end_line": 209,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "exportToCsv",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean exportToCsv(Date startDate, Date endDate, String fileName, List<Map<String, Object>> tasks, List<Map<String, Object>> logs) {",
+        "start_line": 152
+      },
+      "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2": {
+        "class_name": "ImportExportService",
+        "end_line": 147,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "exportToJson",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean exportToJson(Date startDate, Date endDate, String fileName, List<Map<String, Object>> tasks, List<Map<String, Object>> logs) {",
+        "start_line": 125
+      },
+      "com.example.smartplanner.service.ImportExportService.formatDate#5c1d97b807": {
+        "class_name": "ImportExportService",
+        "end_line": 265,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "formatDate",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private String formatDate(Long timestamp, SimpleDateFormat sdf) {",
+        "start_line": 262
+      },
+      "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19": {
+        "class_name": "ImportExportService",
+        "end_line": 252,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "getExportDirectoryFile",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private File getExportDirectoryFile() {",
+        "start_line": 246
+      },
+      "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234": {
+        "class_name": "ImportExportService",
+        "end_line": 242,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "importFromJson",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean importFromJson(File jsonFile, List<Map<String, Object>> tasksOut, List<Map<String, Object>> logsOut) {",
+        "start_line": 214
+      },
+      "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3": {
+        "class_name": "ImportExportService",
+        "end_line": 269,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ImportExportService.java",
+        "name": "safeToString",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private String safeToString(Object obj) {",
+        "start_line": 267
+      },
+      "com.example.smartplanner.service.LogService.getInstance#4dd5775721": {
+        "class_name": "LogService",
+        "end_line": 32,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\LogService.java",
+        "name": "getInstance",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public static synchronized LogService getInstance(Context context) {",
+        "start_line": 27
+      },
+      "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb": {
+        "class_name": "LogService",
+        "end_line": 106,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\LogService.java",
+        "name": "getTaskLogGroups",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public List<TaskLogGroup> getTaskLogGroups() {",
+        "start_line": 59
+      },
+      "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb": {
+        "class_name": "LogService",
+        "end_line": 57,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\LogService.java",
+        "name": "saveTasksSnapshot",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void saveTasksSnapshot(String title, List<AiTask> tasks) {",
+        "start_line": 36
+      },
+      "com.example.smartplanner.service.ShareService.compare#a52deb8977": {
+        "class_name": "ShareService",
+        "end_line": 212,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "compare",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "@Override public int compare(File f1, File f2) {",
+        "start_line": 209
+      },
+      "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105": {
+        "class_name": "ShareService",
+        "end_line": 195,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "getExportDirectory",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private File getExportDirectory() {",
+        "start_line": 189
+      },
+      "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9": {
+        "class_name": "ShareService",
+        "end_line": 184,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "getFileUri",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private Uri getFileUri(File file) {",
+        "start_line": 175
+      },
+      "com.example.smartplanner.service.ShareService.getMimeType#adae1f304f": {
+        "class_name": "ShareService",
+        "end_line": 170,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "getMimeType",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private String getMimeType(String fileName) {",
+        "start_line": 160
+      },
+      "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239": {
+        "class_name": "ShareService",
+        "end_line": 223,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "getRecentExportFiles",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public List<File> getRecentExportFiles() {",
+        "start_line": 200
+      },
+      "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783": {
+        "class_name": "ShareService",
+        "end_line": 133,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "shareCsvData",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void shareCsvData(String csvContent, String fileName, String title) {",
+        "start_line": 116
+      },
+      "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba": {
+        "class_name": "ShareService",
+        "end_line": 53,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "shareFile",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void shareFile(File file, String title, String subject, String text) {",
+        "start_line": 31
+      },
+      "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae": {
+        "class_name": "ShareService",
+        "end_line": 111,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "shareJsonData",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void shareJsonData(String jsonContent, String fileName, String title) {",
+        "start_line": 91
+      },
+      "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50": {
+        "class_name": "ShareService",
+        "end_line": 86,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "shareMultipleFiles",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void shareMultipleFiles(List<File> files, String title, String subject, String text) {",
+        "start_line": 58
+      },
+      "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7": {
+        "class_name": "ShareService",
+        "end_line": 155,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\ShareService.java",
+        "name": "shareTextReport",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void shareTextReport(String reportContent, String fileName, String title) {",
+        "start_line": 138
+      },
+      "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931": {
+        "class_name": "StatisticsService",
+        "end_line": 119,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\StatisticsService.java",
+        "name": "generateStatistics",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public Statistics generateStatistics(Date startDate, Date endDate) {",
+        "start_line": 19
+      },
+      "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66": {
+        "class_name": "StatisticsService",
+        "end_line": 146,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\StatisticsService.java",
+        "name": "generateSummaryText",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "private String generateSummaryText(Statistics stats) {",
+        "start_line": 121
+      },
+      "com.example.smartplanner.service.TaskBreakdownCallback.onError#45002e0c65": {
+        "class_name": "TaskBreakdownCallback",
+        "end_line": 7,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskBreakdownCallback.java",
+        "name": "onError",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "void onError(String error);",
+        "start_line": 7
+      },
+      "com.example.smartplanner.service.TaskBreakdownCallback.onSuccess#b33b6f1aae": {
+        "class_name": "TaskBreakdownCallback",
+        "end_line": 6,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskBreakdownCallback.java",
+        "name": "onSuccess",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "void onSuccess(List<String> tasks);",
+        "start_line": 6
+      },
+      "com.example.smartplanner.service.TaskService.TaskAssistantService#e9f0fa6624": {
+        "class_name": "TaskService",
+        "end_line": 19,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "TaskAssistantService",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public void TaskAssistantService(Context context) {",
+        "start_line": 17
+      },
+      "com.example.smartplanner.service.TaskService.addTask#a8a371270d": {
+        "class_name": "TaskService",
+        "end_line": 48,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "addTask",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public long addTask(Task task) {",
+        "start_line": 22
+      },
+      "com.example.smartplanner.service.TaskService.deleteTask#d3078155d2": {
+        "class_name": "TaskService",
+        "end_line": 178,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "deleteTask",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean deleteTask(int taskId) {",
+        "start_line": 169
+      },
+      "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7": {
+        "class_name": "TaskService",
+        "end_line": 103,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "getTasksByDateRange",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public List<Task> getTasksByDateRange(long startTime, long endTime) {",
+        "start_line": 51
+      },
+      "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708": {
+        "class_name": "TaskService",
+        "end_line": 166,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "getTasksByUserId",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public List<Task> getTasksByUserId(int userId) {",
+        "start_line": 124
+      },
+      "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b": {
+        "class_name": "TaskService",
+        "end_line": 205,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "updateTask",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public boolean updateTask(Task task) {",
+        "start_line": 181
+      },
+      "com.example.smartplanner.service.TaskService.updateTaskStatus#cd860ede80": {
+        "class_name": "TaskService",
+        "end_line": 121,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\service\\TaskService.java",
+        "name": "updateTaskStatus",
+        "package_name": "com.example.smartplanner.service",
+        "signature": "public int updateTaskStatus(int taskId, int status) {",
+        "start_line": 106
+      },
+      "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392": {
+        "class_name": "LoginActivity",
+        "end_line": 76,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\LoginActivity.java",
+        "name": "onCreate",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "@Override protected void onCreate(Bundle savedInstanceState) {",
+        "start_line": 29
+      },
+      "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6": {
+        "class_name": "LoginActivity",
+        "end_line": 90,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\LoginActivity.java",
+        "name": "setupEmailAutocomplete",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "private void setupEmailAutocomplete() {",
+        "start_line": 79
+      },
+      "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392": {
+        "class_name": "RegisterActivity",
+        "end_line": 64,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\RegisterActivity.java",
+        "name": "onCreate",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "@Override protected void onCreate(Bundle savedInstanceState) {",
+        "start_line": 20
+      },
+      "com.example.smartplanner.user.User.getEmail#d26e936246": {
+        "class_name": "User",
+        "end_line": 23,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "getEmail",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public String getEmail() { return email; }",
+        "start_line": 23
+      },
+      "com.example.smartplanner.user.User.getId#4281cd98df": {
+        "class_name": "User",
+        "end_line": 17,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "getId",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public int getId() { return id; }",
+        "start_line": 17
+      },
+      "com.example.smartplanner.user.User.getPassword#6a9ca69bef": {
+        "class_name": "User",
+        "end_line": 26,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "getPassword",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public String getPassword() { return password; }",
+        "start_line": 26
+      },
+      "com.example.smartplanner.user.User.getUsername#84d264cf39": {
+        "class_name": "User",
+        "end_line": 20,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "getUsername",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public String getUsername() { return username; }",
+        "start_line": 20
+      },
+      "com.example.smartplanner.user.User.setEmail#a374cc5542": {
+        "class_name": "User",
+        "end_line": 24,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "setEmail",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public void setEmail(String email) { this.email = email; }",
+        "start_line": 24
+      },
+      "com.example.smartplanner.user.User.setId#57aecdebb5": {
+        "class_name": "User",
+        "end_line": 18,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "setId",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public void setId(int id) { this.id = id; }",
+        "start_line": 18
+      },
+      "com.example.smartplanner.user.User.setPassword#777dada6a0": {
+        "class_name": "User",
+        "end_line": 27,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "setPassword",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public void setPassword(String password) { this.password = password; }",
+        "start_line": 27
+      },
+      "com.example.smartplanner.user.User.setUsername#712985f890": {
+        "class_name": "User",
+        "end_line": 21,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\User.java",
+        "name": "setUsername",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public void setUsername(String username) { this.username = username; }",
+        "start_line": 21
+      },
+      "com.example.smartplanner.user.UserService.getAllEmails#a053fe0c12": {
+        "class_name": "UserService",
+        "end_line": 80,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "name": "getAllEmails",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public List<String> getAllEmails() {",
+        "start_line": 67
+      },
+      "com.example.smartplanner.user.UserService.getUserTasks#f349ec27dc": {
+        "class_name": "UserService",
+        "end_line": 64,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "name": "getUserTasks",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public List<Task> getUserTasks(int userId) {",
+        "start_line": 61
+      },
+      "com.example.smartplanner.user.UserService.isEmailExists#1b1300f40f": {
+        "class_name": "UserService",
+        "end_line": 59,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "name": "isEmailExists",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public boolean isEmailExists(String email) {",
+        "start_line": 52
+      },
+      "com.example.smartplanner.user.UserService.login#4bc8b6f908": {
+        "class_name": "UserService",
+        "end_line": 50,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "name": "login",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public User login(String email, String password) {",
+        "start_line": 31
+      },
+      "com.example.smartplanner.user.UserService.register#4e5f75331e": {
+        "class_name": "UserService",
+        "end_line": 29,
+        "file_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app\\src\\main\\java\\com\\example\\smartplanner\\user\\UserService.java",
+        "name": "register",
+        "package_name": "com.example.smartplanner.user",
+        "signature": "public boolean register(User user) {",
+        "start_line": 19
+      }
+    },
+    "reverse_edges": {
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onDeleteClick#d5145ea20e": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8"
+      ],
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onEditClick#1fd606a3ac": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8"
+      ],
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onStartTimerClick#e663a86c31": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8"
+      ],
+      "com.example.smartplanner.TaskAdapter$OnTaskItemClickListener.onTaskCheckChanged#fbdcad942a": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8"
+      ],
+      "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8": [
+        "com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c"
+      ],
+      "com.example.smartplanner.TaskAdapter.getPosition#9c52825423": [
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e"
+      ],
+      "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd": [
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+        "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+        "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886"
+      ],
+      "com.example.smartplanner.TaskAdapter.setTasks#728bd1badd": [
+        "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483",
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+        "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+        "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886"
+      ],
+      "com.example.smartplanner.TaskLogGroup.getSubTasks#b6ec27981b": [
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8"
+      ],
+      "com.example.smartplanner.TaskLogGroup.getTitle#596cbc1e54": [
+        "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b",
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.TaskLogGroup.setSubTasks#adabb240e5": [
+        "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb"
+      ],
+      "com.example.smartplanner.TaskLogGroup.setTimestamp#1c2741121a": [
+        "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb"
+      ],
+      "com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863": [
+        "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+        "com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe",
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+        "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+        "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+        "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8",
+        "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb"
+      ],
+      "com.example.smartplanner.TaskLogGroupAdapter$OnGroupClickListener.onClick#1470607d9b": [
+        "com.example.smartplanner.TaskLogGroupAdapter.onBindViewHolder#9c8865979b"
+      ],
+      "com.example.smartplanner.TimerActivity.getPickerMillis#de5191d8e6": [
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.TimerActivity.pauseTimer#6a61d5179e": [
+        "com.example.smartplanner.TimerActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.TimerActivity.resetTimer#26184969dd": [
+        "com.example.smartplanner.TimerActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.TimerActivity.startTimer#b064917bd5": [
+        "com.example.smartplanner.TimerActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.TimerActivity.updateDisplay#5685dfa103": [
+        "com.example.smartplanner.TimerActivity.onCreate#3d403d2392",
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.onTick#7e5eb25399",
+        "com.example.smartplanner.TimerActivity.resetTimer#26184969dd",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.UI.AiFragment.displayAiTasks#48f26ed483": [
+        "com.example.smartplanner.UI.AiFragment.onSuccess#663975af3d",
+        "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88"
+      ],
+      "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10": [
+        "com.example.smartplanner.UI.AiFragment.confirmEndTaskSession#66347849ee",
+        "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886": [
+        "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88": [
+        "com.example.smartplanner.UI.AiFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51": [
+        "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b": [
+        "com.example.smartplanner.UI.ExportFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8": [
+        "com.example.smartplanner.UI.LogFragment.onCreateView#1da0be96d2"
+      ],
+      "com.example.smartplanner.database.DatabaseHelper.getLogsBetween#cf3bd3b196": [
+        "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8"
+      ],
+      "com.example.smartplanner.database.DatabaseHelper.getTasksBetween#69526ba5f5": [
+        "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8"
+      ],
+      "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4": [
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.AiTask.getDescription#f3c241661a": [
+        "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+        "com.example.smartplanner.TaskAdapter.getTasks#2c93b01ecd",
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+        "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+        "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.AiTask.getDurationMinutes#3f0b714a64": [
+        "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+        "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+        "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb"
+      ],
+      "com.example.smartplanner.model.AiTask.getId#cfa93b54d1": [
+        "com.example.smartplanner.UI.AiFragment.onStartTimerClick#cefadc2cc0",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.AiTask.isCompleted#5d57aec8a2": [
+        "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+        "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb"
+      ],
+      "com.example.smartplanner.model.AiTask.setCompleted#900ddfe857": [
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+        "com.example.smartplanner.UI.AiFragment.onTaskCheckChanged#3a95e2ddab",
+        "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb"
+      ],
+      "com.example.smartplanner.model.AiTask.setDescription#e04cf8469c": [
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e"
+      ],
+      "com.example.smartplanner.model.AiTask.setDurationMinutes#e90a401e74": [
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e"
+      ],
+      "com.example.smartplanner.model.AiTask.toString#a135813e62": [
+        "com.example.smartplanner.UI.AiFragment.onEditClick#17a896624e",
+        "com.example.smartplanner.UI.AiFragment.showAddSubTaskDialog#d561498886",
+        "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88",
+        "com.example.smartplanner.service.AiService.parseContent#d85e94873e",
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+        "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3",
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66",
+        "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392",
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.model.CozeChatResponse$Message.getContent#fd1d4b6818": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b"
+      ],
+      "com.example.smartplanner.model.CozeChatResponse$Message.getRole#ee1cea69fd": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b"
+      ],
+      "com.example.smartplanner.model.CozeChatResponse$Message.getType#adc7a0ea68": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b",
+        "com.example.smartplanner.service.ImportExportService.importFromJson#b0b4a96234"
+      ],
+      "com.example.smartplanner.model.CozeChatResponse$Message.setType#c6b4c3713e": [
+        "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+        "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50"
+      ],
+      "com.example.smartplanner.model.CozeChatResponse.getMessages#9049b2937f": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b"
+      ],
+      "com.example.smartplanner.model.Statistics.getCategoryDistribution#63a9771e30": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getCompletedTasks#71fdc1bdd4": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getCompletionRate#82425ab1b2": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getEndDate#e205ea6fa6": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getOverdueTasks#04c16342ca": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getStartDate#9068bead5c": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getTotalFocusTime#e1087d8658": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.getTotalTasks#6016ed7e0f": [
+        "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66"
+      ],
+      "com.example.smartplanner.model.Statistics.setCategoryDistribution#5a05416edd": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setCompletedTasks#509b10e1de": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setCompletionRate#56f13cd364": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setDailyCompletionRate#523c003bf7": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setEndDate#5efa5c6fbf": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setOverdueTasks#05d25402ca": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setStartDate#28ffe1b798": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setSummary#98df5a3297": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setTotalFocusTime#47d9d76e23": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Statistics.setTotalTasks#649b2074a9": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.model.Task.getCategory#7f5a6c50f0": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getCreateTime#87b09a3f0f": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getDeadline#955c152860": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getEstimatedMinutes#e8f4489348": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getOriginalGoal#3c95843e26": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getParentTaskId#5754da3a37": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getPriority#d5dcdd1bef": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getStatus#12389c27c6": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getTags#677de39b11": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.getUserId#9696173d42": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d"
+      ],
+      "com.example.smartplanner.model.Task.isAiGenerated#b767fa06b9": [
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.service.TaskService.updateTask#774cdc0a6b"
+      ],
+      "com.example.smartplanner.model.Task.setAiGenerated#5979cf601d": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setCategory#b1f4074aac": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setCreateTime#d6fbf36b86": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setDeadline#faa0d0c941": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setDescription#7abf5114d3": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setEstimatedMinutes#cbdf4af0c3": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setId#57aecdebb5": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setOriginalGoal#39d3404344": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setParentTaskId#077a95ad4d": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setPriority#736cdf3f06": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setStatus#5e15f0ad6d": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setTags#907c643d6e": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setTitle#5d117013ce": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.Task.setUserId#7c822efe4b": [
+        "com.example.smartplanner.service.TaskService.getTasksByDateRange#451aeefcf7",
+        "com.example.smartplanner.service.TaskService.getTasksByUserId#748e88c708"
+      ],
+      "com.example.smartplanner.model.TaskLog.getActionTime#ddcfb4ffe5": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.getActionType#a4f8dde485": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.getDuration#3949114ae0": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.getNote#11dd4eaa76": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.getTaskId#49dd9f7f04": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.isChecked#813b1ecc65": [
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4"
+      ],
+      "com.example.smartplanner.model.TaskLog.setActionTime#853e852633": [
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.TaskLog.setActionType#4d809e1873": [
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.TaskLog.setChecked#6a22a62f3b": [
+        "com.example.smartplanner.LogAdapter.onBindViewHolder#b2b3f20343",
+        "com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8",
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.TaskLog.setDuration#48b3c41685": [
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.TaskLog.setNote#ebd99b6e8a": [
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77"
+      ],
+      "com.example.smartplanner.model.TaskLog.setTaskId#c004bb6f9d": [
+        "com.example.smartplanner.TimerActivity.onFinish#b29da053c8",
+        "com.example.smartplanner.TimerActivity.saveTaskLog#a747368d77",
+        "com.example.smartplanner.TimerActivity.startTimer#b064917bd5"
+      ],
+      "com.example.smartplanner.model.TaskLogDao.insert#85a54e54fd": [
+        "com.example.smartplanner.database.DatabaseHelper.insertLastTaskSnapshot#816c2ead8c",
+        "com.example.smartplanner.database.DatabaseHelper.insertTaskLog#28867926a4",
+        "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb",
+        "com.example.smartplanner.service.TaskService.addTask#a8a371270d",
+        "com.example.smartplanner.user.UserService.register#4e5f75331e"
+      ],
+      "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9": [
+        "com.example.smartplanner.UI.AiFragment.showAiTaskDialog#1de39bca88"
+      ],
+      "com.example.smartplanner.service.AiService.parseContent#d85e94873e": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b"
+      ],
+      "com.example.smartplanner.service.AiTaskParserCallback.onError#45002e0c65": [
+        "com.example.smartplanner.service.AiService.getTaskBreakdown#a68870efb9",
+        "com.example.smartplanner.service.AiService.onFailure#849c6a6eec",
+        "com.example.smartplanner.service.AiService.onResponse#828017a41b"
+      ],
+      "com.example.smartplanner.service.AiTaskParserCallback.onSuccess#50028d4d40": [
+        "com.example.smartplanner.service.AiService.parseContent#d85e94873e"
+      ],
+      "com.example.smartplanner.service.ImportExportService.escapeCsv#91155d31ad": [
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694": [
+        "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8": [
+        "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5": [
+        "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8"
+      ],
+      "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2": [
+        "com.example.smartplanner.service.ImportExportService.exportAllData#3690650694",
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8"
+      ],
+      "com.example.smartplanner.service.ImportExportService.formatDate#5c1d97b807": [
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5"
+      ],
+      "com.example.smartplanner.service.ImportExportService.getExportDirectoryFile#74be323d19": [
+        "com.example.smartplanner.service.ImportExportService.exportAndShareAllFormats#ce14cc92e8",
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5",
+        "com.example.smartplanner.service.ImportExportService.exportToJson#e6347924b2"
+      ],
+      "com.example.smartplanner.service.ImportExportService.safeToString#69c5e9dfc3": [
+        "com.example.smartplanner.service.ImportExportService.exportToCsv#5827a148b5"
+      ],
+      "com.example.smartplanner.service.LogService.getInstance#4dd5775721": [
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10",
+        "com.example.smartplanner.UI.ExportFragment.exportData#5986836c51",
+        "com.example.smartplanner.UI.ExportFragment.shareData#39846eeb8b",
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8"
+      ],
+      "com.example.smartplanner.service.LogService.getTaskLogGroups#b4b396beeb": [
+        "com.example.smartplanner.UI.LogFragment.loadLogs#a36b8ae1e8"
+      ],
+      "com.example.smartplanner.service.LogService.saveTasksSnapshot#c47776ccbb": [
+        "com.example.smartplanner.UI.AiFragment.endCurrentTaskSession#fca8dd4e10"
+      ],
+      "com.example.smartplanner.service.ShareService.compare#a52deb8977": [
+        "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239"
+      ],
+      "com.example.smartplanner.service.ShareService.getExportDirectory#515d2b5105": [
+        "com.example.smartplanner.service.ShareService.getRecentExportFiles#a3dc171239",
+        "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+        "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+        "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7"
+      ],
+      "com.example.smartplanner.service.ShareService.getFileUri#08546f83b9": [
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba",
+        "com.example.smartplanner.service.ShareService.shareMultipleFiles#d1ac678b50"
+      ],
+      "com.example.smartplanner.service.ShareService.getMimeType#adae1f304f": [
+        "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba"
+      ],
+      "com.example.smartplanner.service.ShareService.shareFile#3b11ea41ba": [
+        "com.example.smartplanner.service.ShareService.shareCsvData#f5be03b783",
+        "com.example.smartplanner.service.ShareService.shareJsonData#a3a843feae",
+        "com.example.smartplanner.service.ShareService.shareTextReport#b62d33b8c7"
+      ],
+      "com.example.smartplanner.service.StatisticsService.generateSummaryText#5aad4efb66": [
+        "com.example.smartplanner.service.StatisticsService.generateStatistics#b06f0d5931"
+      ],
+      "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6": [
+        "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.user.User.getEmail#d26e936246": [
+        "com.example.smartplanner.user.UserService.register#4e5f75331e"
+      ],
+      "com.example.smartplanner.user.User.getId#4281cd98df": [
+        "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.user.User.getPassword#6a9ca69bef": [
+        "com.example.smartplanner.user.UserService.register#4e5f75331e"
+      ],
+      "com.example.smartplanner.user.User.getUsername#84d264cf39": [
+        "com.example.smartplanner.user.UserService.register#4e5f75331e"
+      ],
+      "com.example.smartplanner.user.User.setEmail#a374cc5542": [
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908"
+      ],
+      "com.example.smartplanner.user.User.setId#57aecdebb5": [
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908"
+      ],
+      "com.example.smartplanner.user.User.setPassword#777dada6a0": [
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908"
+      ],
+      "com.example.smartplanner.user.User.setUsername#712985f890": [
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392",
+        "com.example.smartplanner.user.UserService.login#4bc8b6f908"
+      ],
+      "com.example.smartplanner.user.UserService.getAllEmails#a053fe0c12": [
+        "com.example.smartplanner.user.LoginActivity.setupEmailAutocomplete#d3dec44fc6"
+      ],
+      "com.example.smartplanner.user.UserService.isEmailExists#1b1300f40f": [
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.user.UserService.login#4bc8b6f908": [
+        "com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392"
+      ],
+      "com.example.smartplanner.user.UserService.register#4e5f75331e": [
+        "com.example.smartplanner.user.RegisterActivity.onCreate#3d403d2392"
+      ]
+    },
+    "stats": {
+      "ast_enabled": true,
+      "ast_fail_rate": 0.0,
+      "ast_parse_rate": 1.0,
+      "calls_ambiguous": 35,
+      "calls_external": 945,
+      "calls_found": 292,
+      "calls_internal": 292,
+      "calls_internal_unresolved": 0,
+      "calls_total": 1237,
+      "calls_unresolved": 0,
+      "edges_added": 292,
+      "edges_by_resolution": {
+        "arg_count": 1,
+        "fallback_first": 263,
+        "qualified": 16,
+        "same_package": 12
+      },
+      "files_ast_attempted": 34,
+      "files_ast_fail": 0,
+      "files_ast_ok": 34,
+      "files_regex_used": 0,
+      "files_total": 34,
+      "methods_indexed": 223,
+      "regex_fallback_rate": 0.0
+    }
+  },
+  "global_risks": [],
+  "modules": {
+    "app": {
+      "components": [
+        {
+          "exported": true,
+          "lifecycle_methods": [
+            "onCreate"
+          ],
+          "name": ".user.LoginActivity",
+          "permissions": [],
+          "risk_reasons": [
+            "Exported component (Entry Point)"
+          ],
+          "risk_score": 2,
+          "type": "Activity"
+        },
+        {
+          "exported": false,
+          "lifecycle_methods": [
+            "onCreate"
+          ],
+          "name": ".UI.MainActivity",
+          "permissions": [],
+          "risk_reasons": [],
+          "risk_score": 0,
+          "type": "Activity"
+        },
+        {
+          "exported": false,
+          "lifecycle_methods": [
+            "onCreate"
+          ],
+          "name": ".user.RegisterActivity",
+          "permissions": [],
+          "risk_reasons": [],
+          "risk_score": 0,
+          "type": "Activity"
+        },
+        {
+          "exported": false,
+          "lifecycle_methods": [
+            "onCreate",
+            "onDestroy"
+          ],
+          "name": ".TimerActivity",
+          "permissions": [],
+          "risk_reasons": [],
+          "risk_score": 0,
+          "type": "Activity"
+        },
+        {
+          "exported": false,
+          "lifecycle_methods": [],
+          "name": "androidx.core.content.FileProvider",
+          "permissions": [],
+          "risk_reasons": [],
+          "risk_score": 0,
+          "type": "Provider"
+        }
+      ],
+      "dependencies": [],
+      "name": "app",
+      "path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner\\app",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    }
+  },
+  "project_path": "d:\\nju\\源代码解析\\SourceCode\\test\\smartplanner"
+}

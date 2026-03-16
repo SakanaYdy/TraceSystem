@@ -1,0 +1,10 @@
+{
+  "schema_version": "v2",
+  "run_id": "0cfa021f6b5e479599c09a9a9585b385",
+  "outputs": [
+    "normalized_ast.json",
+    "parse_report.json",
+    "cpg_nodes.json",
+    "cpg_edges.json"
+  ]
+}

@@ -1,0 +1,9 @@
+tree-sitter
+tree-sitter-languages
+openai
+dashscope
+networkx
+pydantic
+pytest
+chromadb
+neo4j
