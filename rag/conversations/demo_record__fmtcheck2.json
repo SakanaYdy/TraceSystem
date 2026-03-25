@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "详细说明登录如何实现"
+  },
+  {
+    "role": "assistant",
+    "content": "结论：这个能力的核心实现是 `任务项：勾选完成`，关键方法是 `TaskAdapter$TaskViewHolder.bind`。\n\n核心推理路径：\n1. 该能力首先由 `TaskAdapter$TaskViewHolder.bind` 接收请求，因为这里承担“入口编排”职责，决定执行上下文。\n2. 核心处理发生在 `TaskAdapter.getPosition`，说明业务规则并非散落，而是集中在少数关键节点中。\n3. 结果在 `结果输出逻辑` 体现，因此可以判断 `任务项：勾选完成` 的实现机制是“入口 -> 处理 -> 输出”的链式结构。\n\n关键证据：\n1. `TaskAdapter$TaskViewHolder.bind` 出现在 `TaskAdapter.java`，可直接指向该能力的关键执行点。（对应能力：任务项：勾选完成）\n2. `TaskAdapter.getPosition` 出现在 `TaskAdapter.java`，可直接指向该能力的关键执行点。（对应能力：任务项：编辑）\n\n补充说明：当前结论主要基于功能索引结果，若需代码级精确定位，可继续指定类名或方法名。\n\n涉及文件：\n`TaskAdapter.java`"
+  }
+]

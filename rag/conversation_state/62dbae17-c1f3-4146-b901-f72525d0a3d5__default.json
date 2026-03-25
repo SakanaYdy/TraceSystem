@@ -1,0 +1,19 @@
+{
+  "turn_count": 2,
+  "last_user_message": "登录功能如何实现的",
+  "seen_context_keys": [
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/AndroidManifest.xml|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/AndroidManifest.xml:1",
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Statistics.java|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Statistics.java:fn:setDailyCompletionRate:1",
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Task.java|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Task.java:fn:setStatus:3:part:0",
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Task.java|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/model/Task.java:fn:setStatus:3:part:1",
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/service/TaskService.java|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/service/TaskService.java:fn:getTasksByDateRange:2:part:2",
+    "uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/service/TaskService.java|uploads/62dbae17-c1f3-4146-b901-f72525d0a3d5/smartplanner/app/src/main/java/com/example/smartplanner/service/TaskService.java:fn:getTasksByDateRange:2:part:3",
+    "output/feature_chain_index_docs.jsonl#32:com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392|com.example.smartplanner.user.LoginActivity_btn_login|output/feature_chain_index_docs.jsonl#32:com.example.smartplanner.user.LoginActivity.onCreate#3d403d2392|com.example.smartplanner.user.LoginActivity_btn_login:0",
+    "output/feature_chain_index_docs.jsonl#33:com.example.smartplanner.user.UserService.login#4bc8b6f908|com.example.smartplanner.user.LoginActivity_btn_login|output/feature_chain_index_docs.jsonl#33:com.example.smartplanner.user.UserService.login#4bc8b6f908|com.example.smartplanner.user.LoginActivity_btn_login:0",
+    "output/feature_chain_index_docs.jsonl#34:com.example.smartplanner.user.User.setId#57aecdebb5|com.example.smartplanner.user.LoginActivity_btn_login|output/feature_chain_index_docs.jsonl#34:com.example.smartplanner.user.User.setId#57aecdebb5|com.example.smartplanner.user.LoginActivity_btn_login:0",
+    "output/feature_chain_index_docs.jsonl#35:com.example.smartplanner.user.User.setEmail#a374cc5542|com.example.smartplanner.user.LoginActivity_btn_login|output/feature_chain_index_docs.jsonl#35:com.example.smartplanner.user.User.setEmail#a374cc5542|com.example.smartplanner.user.LoginActivity_btn_login:0",
+    "output/feature_chain_index_docs.jsonl#36:com.example.smartplanner.user.User.setUsername#712985f890|com.example.smartplanner.user.LoginActivity_btn_login|output/feature_chain_index_docs.jsonl#36:com.example.smartplanner.user.User.setUsername#712985f890|com.example.smartplanner.user.LoginActivity_btn_login:0",
+    "output/feature_chain_index_docs.jsonl#0:com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801|com.example.smartplanner.UI.AiFragment_AI_btnAiTask|output/feature_chain_index_docs.jsonl#0:com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801|com.example.smartplanner.UI.AiFragment_AI_btnAiTask:0"
+  ],
+  "updated_at": "2026-03-23T17:14:23"
+}

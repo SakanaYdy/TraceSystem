@@ -1,0 +1,17 @@
+{
+  "record_id": "demo_record",
+  "updated_at": "2026-03-18T21:57:06",
+  "digest": "9abdf0104b47fc54c7e63e2b463a2bb55ce39e50f95985e16aa3f46acd41457b",
+  "doc_count": 3,
+  "chunk_count": 12,
+  "vector_result": {
+    "enabled": true,
+    "indexed": 12,
+    "collection": "project_demo_record"
+  },
+  "graph_result": {
+    "enabled": true,
+    "indexed": 0,
+    "error": "Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):\nFailed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] 由于目标计算机积极拒绝，无法连接。)\nFailed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] 由于目标计算机积极拒绝，无法连接。)"
+  }
+}

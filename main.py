@@ -411,6 +411,7 @@ def main():
                 feature_path,
                 title="# 用户需求链报告 (Feature Chain Report)",
                 extra_header_lines=extra,
+                call_graph=call_graph,
             )
             print(f"  - Feature Chain report saved to {feature_path}")
 
@@ -420,7 +421,7 @@ def main():
                 print(f"  - Feature Chain visualization saved to {index}")
         else:
             intent_query_path = os.path.join(output_path, 'intent_query_report.md')
-            generate_intent_query_report(intent_query_result, intent_query_path)
+            generate_intent_query_report(intent_query_result, intent_query_path, call_graph=call_graph)
             print(f"  - Intent Chain report saved to {intent_query_path}")
             viz_dir = os.path.join(output_path, "visualization", "intent_query")
             index = write_intent_query_viz(intent_query_result, viz_dir).get("index", "")
@@ -443,6 +444,26 @@ def main():
         )
         print(f"  - Feature Chains bundle report saved to {bundle_report}")
         print(f"  - Feature Chains bundle visualization saved to {bundle_viz}")
+
+        full_code_bundle = os.path.join(output_path, "feature_chains_full_code_bundle.md")
+        generate_feature_full_code_bundle(
+            feature_catalog=feature_catalog,
+            tracer=tracer,
+            output_path=full_code_bundle,
+            call_graph=call_graph,
+            project_root=project_path,
+        )
+        print(f"  - Feature Chains full code bundle saved to {full_code_bundle}")
+
+        index_docs_path = os.path.join(output_path, "feature_chain_index_docs.jsonl")
+        generate_feature_chain_index_docs(
+            feature_catalog=feature_catalog,
+            tracer=tracer,
+            output_path=index_docs_path,
+            call_graph=call_graph,
+            project_root=project_path,
+        )
+        print(f"  - Feature Chain index docs saved to {index_docs_path}")
 
     print("Analysis Complete.")
 
@@ -472,6 +493,296 @@ def _safe_mermaid_id(raw: str) -> str:
     if not t:
         return "id_" + hashlib.md5(b"unknown").hexdigest()[:10]
     return "id_" + hashlib.md5(t.encode("utf-8")).hexdigest()[:10]
+
+
+def _detect_code_lang(file_path: str) -> str:
+    ext = os.path.splitext(str(file_path or ""))[1].lower()
+    if ext == ".java":
+        return "java"
+    if ext == ".kt":
+        return "kotlin"
+    if ext == ".xml":
+        return "xml"
+    if ext == ".py":
+        return "python"
+    if ext in {".js", ".jsx"}:
+        return "javascript"
+    if ext in {".ts", ".tsx"}:
+        return "typescript"
+    if ext == ".json":
+        return "json"
+    if ext == ".md":
+        return "markdown"
+    return "text"
+
+
+def _read_file_lines_cached(file_path: str, cache: Dict[str, List[str]]) -> List[str]:
+    fp = os.path.abspath(str(file_path or ""))
+    if not fp:
+        return []
+    if fp in cache:
+        return cache[fp]
+    try:
+        with open(fp, "r", encoding="utf-8", errors="ignore") as f:
+            lines = f.readlines()
+    except Exception:
+        lines = []
+    cache[fp] = lines
+    return lines
+
+
+def _extract_method_code_block(node, file_lines_cache: Dict[str, List[str]]) -> str:
+    if not node:
+        return ""
+    fp = str(getattr(node, "file_path", "") or "")
+    if not fp:
+        return ""
+    start_line = int(getattr(node, "start_line", 0) or 0)
+    end_line = int(getattr(node, "end_line", 0) or 0)
+    if start_line <= 0:
+        return ""
+
+    lines = _read_file_lines_cached(fp, file_lines_cache)
+    if not lines:
+        return ""
+
+    n = len(lines)
+    start_idx = max(0, min(n - 1, start_line - 1))
+    if end_line <= 0:
+        end_idx = min(n - 1, start_idx + 200)
+    else:
+        end_idx = max(start_idx, min(n - 1, end_line - 1))
+
+    block = "".join(lines[start_idx:end_idx + 1]).rstrip("\n")
+    if not block:
+        return ""
+    return block
+
+
+def _collect_anchor_chain_nodes(anchor_item: Dict) -> List[str]:
+    seq: List[str] = []
+    for m in (anchor_item.get("upstream_paths_nodes", []) or []):
+        for n in (m or []):
+            if n:
+                seq.append(n)
+    anchor = str(anchor_item.get("anchor", "") or "")
+    if anchor:
+        seq.append(anchor)
+    for m in (anchor_item.get("downstream_paths_nodes", []) or []):
+        for n in (m or []):
+            if n:
+                seq.append(n)
+
+    out: List[str] = []
+    seen = set()
+    for n in seq:
+        if n in seen:
+            continue
+        seen.add(n)
+        out.append(n)
+    return out
+
+
+def _write_chain_full_code_blocks(
+    f,
+    call_graph,
+    nodes: List[str],
+    file_lines_cache: Dict[str, List[str]],
+):
+    f.write("### 链路函数完整代码块（去重汇总）\n\n")
+    if not nodes:
+        f.write("(无)\n\n")
+        return
+
+    wrote = 0
+    for idx, m in enumerate(nodes, start=1):
+        node = (getattr(call_graph, "nodes", {}) or {}).get(m) if call_graph else None
+        if not node:
+            continue
+        code = _extract_method_code_block(node, file_lines_cache)
+        if not code:
+            continue
+        fp = str(getattr(node, "file_path", "") or "")
+        st = int(getattr(node, "start_line", 0) or 0)
+        ed = int(getattr(node, "end_line", 0) or 0)
+        lang = _detect_code_lang(fp)
+
+        f.write(f"#### {idx}. {_method_link(call_graph, m, prefer_short=False)}\n\n")
+        if fp and st > 0:
+            f.write(f"- 位置: {_link_file(fp, st, text=f'{fp}:{st}')}")
+            if ed > 0:
+                f.write(f" ~ `{ed}`")
+            f.write("\n")
+        f.write("\n")
+        f.write(f"```{lang}\n{code}\n```\n\n")
+        wrote += 1
+
+    if wrote == 0:
+        f.write("(无可提取代码块)\n\n")
+
+
+def generate_feature_full_code_bundle(
+    feature_catalog: Dict,
+    tracer,
+    output_path: str,
+    call_graph=None,
+    project_root: str = "",
+):
+    feats = (feature_catalog or {}).get("features", []) or []
+    feats = [x for x in feats if x]
+    feats.sort(key=lambda x: (str(x.get("screen", "")), str(x.get("name", "")), str((x.get("ui_evidence", {}) or {}).get("view_id", ""))))
+
+    intent_analyzer = IntentAnalyzer(tracer, project_root=project_root)
+    file_lines_cache: Dict[str, List[str]] = {}
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write("# 功能需求调用链完整代码汇总\n\n")
+        f.write(f"- 生成时间: `{_now_text()}`\n")
+        f.write(f"- Target: `{_md_escape_cell((feature_catalog or {}).get('project_root','') or project_root)}`\n")
+        f.write(f"- 功能数量: `{len(feats)}`\n\n")
+
+        f.write("## 目录\n\n")
+        for i, feat in enumerate(feats, start=1):
+            name = _md_escape_cell(feat.get("name", "") or "")
+            screen = _md_escape_cell(feat.get("screen", "") or "")
+            f.write(f"- {i}. `{name}` / `{screen}`\n")
+        f.write("\n")
+
+        for i, feat in enumerate(feats, start=1):
+            name = feat.get("name", "") or ""
+            screen = feat.get("screen", "") or ""
+            ui = feat.get("ui_evidence", {}) or {}
+            anchors = (feat.get("anchors", []) or [])[:3]
+
+            f.write(f"## {i}. {name}\n\n")
+            f.write(f"- 页面: `{_md_escape_cell(screen)}`\n")
+            if ui.get("layout_file"):
+                f.write(
+                    f"- UI证据: {_link_file(ui.get('layout_file',''), None, text=os.path.basename(ui.get('layout_file','')))} / "
+                    f"`{_md_escape_cell(ui.get('view_id',''))}` / `{_md_escape_cell(ui.get('text',''))}`\n"
+                )
+            f.write("\n")
+
+            if not anchors:
+                f.write("(无锚点，无法生成调用链代码块)\n\n---\n")
+                continue
+
+            res = intent_analyzer.analyze_intent_query(
+                str(name),
+                initial_anchors=anchors,
+                ui_text_hits=_bundle_ui_hits(feat),
+                strict_anchors=True,
+                anchor_limit=1,
+                enable_llm=False,
+            )
+            a0 = ((res or {}).get("anchors", []) or [])
+            if not a0:
+                f.write("(锚点解析为空，无法生成调用链代码块)\n\n---\n")
+                continue
+
+            nodes = _collect_anchor_chain_nodes(a0[0])
+            _write_chain_full_code_blocks(
+                f=f,
+                call_graph=call_graph,
+                nodes=nodes,
+                file_lines_cache=file_lines_cache,
+            )
+            f.write("---\n")
+
+
+def generate_feature_chain_index_docs(
+    feature_catalog: Dict,
+    tracer,
+    output_path: str,
+    call_graph=None,
+    project_root: str = "",
+):
+    """Write RAG-friendly JSONL docs: one method code block per line with rich metadata."""
+    feats = (feature_catalog or {}).get("features", []) or []
+    feats = [x for x in feats if x]
+    feats.sort(key=lambda x: (str(x.get("screen", "")), str(x.get("name", "")), str((x.get("ui_evidence", {}) or {}).get("view_id", ""))))
+
+    intent_analyzer = IntentAnalyzer(tracer, project_root=project_root)
+    file_lines_cache: Dict[str, List[str]] = {}
+
+    out_dir = os.path.dirname(os.path.abspath(output_path))
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        for feat in feats:
+            feature_name = str(feat.get("name", "") or "")
+            screen = str(feat.get("screen", "") or "")
+            ui = feat.get("ui_evidence", {}) or {}
+            view_id = str(ui.get("view_id", "") or "")
+            ui_text = str(ui.get("text", "") or "")
+            anchors = (feat.get("anchors", []) or [])[:3]
+            if not anchors:
+                continue
+
+            res = intent_analyzer.analyze_intent_query(
+                str(feature_name),
+                initial_anchors=anchors,
+                ui_text_hits=_bundle_ui_hits(feat),
+                strict_anchors=True,
+                anchor_limit=1,
+                enable_llm=False,
+            )
+            a0s = ((res or {}).get("anchors", []) or [])
+            if not a0s:
+                continue
+
+            a0 = a0s[0]
+            nodes = _collect_anchor_chain_nodes(a0)
+            for order, method_full in enumerate(nodes, start=1):
+                node = (getattr(call_graph, "nodes", {}) or {}).get(method_full) if call_graph else None
+                if not node:
+                    continue
+
+                code = _extract_method_code_block(node, file_lines_cache)
+                if not code:
+                    continue
+
+                file_path = str(getattr(node, "file_path", "") or "")
+                start_line = int(getattr(node, "start_line", 0) or 0)
+                end_line = int(getattr(node, "end_line", 0) or 0)
+                signature = str(getattr(node, "signature", "") or "")
+                lang = _detect_code_lang(file_path)
+                rel_path = os.path.relpath(file_path, project_root).replace("\\", "/") if (file_path and project_root and os.path.exists(file_path)) else file_path
+
+                text = (
+                    f"功能:{feature_name}\n"
+                    f"页面:{screen}\n"
+                    f"控件:{view_id}\n"
+                    f"文案:{ui_text}\n"
+                    f"方法:{method_full}\n"
+                    f"签名:{signature}\n"
+                    f"位置:{rel_path}:{start_line}-{end_line}\n"
+                    f"代码语言:{lang}\n"
+                    "代码:\n"
+                    f"{code}"
+                )
+
+                rec = {
+                    "doc_type": "feature_chain_method_code",
+                    "feature_id": str(feat.get("id", "") or ""),
+                    "feature_name": feature_name,
+                    "screen": screen,
+                    "view_id": view_id,
+                    "ui_text": ui_text,
+                    "anchor": str(a0.get("anchor", "") or ""),
+                    "method_order": order,
+                    "method_full_name": method_full,
+                    "method_signature": signature,
+                    "file_path": file_path,
+                    "path": rel_path,
+                    "start_line": start_line,
+                    "end_line": end_line,
+                    "language": lang,
+                    "text": text,
+                    "code": code,
+                }
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
 def generate_feature_chains_bundle(
@@ -672,7 +983,9 @@ def generate_intent_query_report(
     path: str,
     title: str = "# 目标式意图链报告 (Intent Chain Report)",
     extra_header_lines: Optional[List[str]] = None,
+    call_graph=None,
 ):
+    file_lines_cache: Dict[str, List[str]] = {}
     with open(path, 'w', encoding='utf-8') as f:
         f.write((title or "# 目标式意图链报告 (Intent Chain Report)").rstrip() + "\n\n")
         f.write(f"- 生成时间: `{_now_text()}`\n")
@@ -825,6 +1138,14 @@ def generate_intent_query_report(
 
             _write_path_table("上游触发链 (UI/入口 → 锚点)", item.get("upstream_paths_nodes", []), item.get("upstream_paths", []))
             _write_path_table("下游执行链 (锚点 → 业务/数据/回写)", item.get("downstream_paths_nodes", []), item.get("downstream_paths", []))
+
+            nodes_for_code = _collect_anchor_chain_nodes(item)
+            _write_chain_full_code_blocks(
+                f=f,
+                call_graph=call_graph,
+                nodes=nodes_for_code,
+                file_lines_cache=file_lines_cache,
+            )
 
             f.write("### AI 深度解读\n\n")
             f.write(_normalize_heading_levels(_strip_markdown_fence(item.get("llm_markdown", "") or ""), base_level=4) + "\n\n")

@@ -10,6 +10,7 @@ import json
 from typing import List, Optional
 from pydantic import BaseModel
 from datetime import datetime
+import time
 
 # Import AnalysisService
 from server.analysis_service import AnalysisService
@@ -61,6 +62,8 @@ class RagChatRequest(BaseModel):
     message: str
     history: Optional[List[RagMessage]] = None
     top_k: Optional[int] = 6
+    session_id: Optional[str] = "default"
+    reset_memory: Optional[bool] = False
 
 
 class RagSearchRequest(BaseModel):
@@ -68,6 +71,7 @@ class RagSearchRequest(BaseModel):
     query: str
     top_k: Optional[int] = 8
     force_reindex: Optional[bool] = False
+
 
 def load_history():
     if os.path.exists(HISTORY_FILE):
@@ -87,18 +91,22 @@ def run_analysis_task(record_id: str, project_path: str):
     try:
         # Update status to analyzing
         history = load_history()
+        current_record = None
         for r in history:
             if r["id"] == record_id:
+                current_record = r
                 r["status"] = "analyzing"
         save_history(history)
 
+        # Generate timestamped output directory: project_name_HHMMSS
+        project_name = (current_record.get("filename", "project") or "project").split(".")[0] if current_record else "project"
+        time_suffix = datetime.now().strftime("%H%M%S")
+        output_subdir = f"{project_name}_{time_suffix}"
+        project_output_dir = os.path.join(OUTPUT_DIR, output_subdir)
+        os.makedirs(project_output_dir, exist_ok=True)
+
         # Run analysis
-        # For now, we overwrite the main OUTPUT_DIR so the frontend works with static files
-        # Ideally, we should output to OUTPUT_DIR/record_id and have frontend fetch from there
-        # But to keep frontend simple for MVP, we'll just use OUTPUT_DIR
-        # Note: This means concurrent analyses will race on OUTPUT_DIR.
-        # Given single user usage, this is acceptable for now.
-        result = analysis_service.run_analysis(project_path, OUTPUT_DIR)
+        result = analysis_service.run_analysis(project_path, project_output_dir)
         
         # Update status to completed
         history = load_history()
@@ -106,8 +114,9 @@ def run_analysis_task(record_id: str, project_path: str):
             if r["id"] == record_id:
                 r["status"] = "completed"
                 r["result_path"] = "/frontend/index.html"
+                r["output_dir"] = project_output_dir
         save_history(history)
-        print(f"Background task completed for {record_id}")
+        print(f"Background task completed for {record_id}: output to {project_output_dir}")
 
     except Exception as e:
         print(f"Analysis failed for {record_id}: {e}")
@@ -136,8 +145,20 @@ async def rag_chat(payload: RagChatRequest):
         message=payload.message,
         history=history,
         top_k=payload.top_k or 6,
+        session_id=payload.session_id,
+        reset_memory=bool(payload.reset_memory),
     )
     return result
+
+
+@app.get("/api/rag/conversation/{record_id}")
+async def rag_get_conversation(record_id: str, session_id: str = "default", limit: int = 30):
+    return rag_service.get_conversation(record_id=record_id, session_id=session_id, limit=limit)
+
+
+@app.delete("/api/rag/conversation/{record_id}")
+async def rag_clear_conversation(record_id: str, session_id: str = "default"):
+    return rag_service.clear_conversation(record_id=record_id, session_id=session_id)
 
 
 @app.post("/api/rag/index/{record_id}")
@@ -184,7 +205,8 @@ async def upload_source(file: UploadFile = File(...)):
         "filename": file.filename,
         "upload_time": timestamp,
         "status": "pending",
-        "result_path": ""
+        "result_path": "",
+        "output_dir": ""
     }
     
     history = load_history()

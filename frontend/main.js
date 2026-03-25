@@ -8,6 +8,7 @@ const KG_PATH = "../output/knowledge_graph.json";
 const NODE_INDEX_PATH = "../output/node_index.json";
 const CALL_GRAPH_PATH = "../output/call_graph_edges_v2.json";
 const API_BASE = "http://localhost:8080/api";
+const DEFAULT_CHAT_SESSION_ID = "default";
 
 const state = {
   catalog: null,
@@ -23,9 +24,11 @@ const state = {
   rootFileEntries: [],
   rootFilesByName: new Map(),
   activeRecordId: localStorage.getItem("activeRecordId") || "",
+  chatSessionId: DEFAULT_CHAT_SESSION_ID,
   ragProjects: [],
   chatMessages: [],
   ragBusy: false,
+  historyPollTimer: null,
   iterationDocs: [],
   activeIterationPath: "",
   config: {
@@ -71,6 +74,7 @@ const els = {
   chatEvidence: document.getElementById("chatEvidence"),
   chatInput: document.getElementById("chatInput"),
   chatSendBtn: document.getElementById("chatSendBtn"),
+  chatResetBtn: document.getElementById("chatResetBtn"),
 
   historyList: document.getElementById("historyList"),
 
@@ -148,6 +152,30 @@ function setActiveNav(page) {
       el.classList.remove("nav__item--active");
     }
   });
+}
+
+function stopHistoryPolling() {
+  if (state.historyPollTimer) {
+    clearTimeout(state.historyPollTimer);
+    state.historyPollTimer = null;
+  }
+}
+
+function scheduleHistoryPolling(delayMs = 3000) {
+  stopHistoryPolling();
+  state.historyPollTimer = setTimeout(async () => {
+    const records = await loadHistory();
+    const hasRunning = Array.isArray(records) && records.some(r => ["pending", "analyzing"].includes(String(r.status || "")));
+    if (parseHashRoute().page === "history" && hasRunning) {
+      scheduleHistoryPolling(3000);
+      return;
+    }
+
+    if (parseHashRoute().page === "history") {
+      await loadRagProjects();
+    }
+    stopHistoryPolling();
+  }, Math.max(500, delayMs));
 }
 
 // Data Loading
@@ -1057,11 +1085,12 @@ function renderForRoute() {
   document.querySelectorAll(".view-section").forEach(el => el.classList.remove("view-section--active"));
 
   if (page === "home") {
+    stopHistoryPolling();
     const view = document.getElementById("view-home");
     if (view) view.classList.add("view-section--active");
     loadRagProjects().then(() => {
       renderProjectList();
-      renderChat();
+      return loadConversationMemory(state.activeRecordId);
     });
     return;
   }
@@ -1069,9 +1098,18 @@ function renderForRoute() {
   if (page === "history") {
     const view = document.getElementById("view-history");
     if (view) view.classList.add("view-section--active");
-    loadHistory();
+    loadHistory().then((records) => {
+      const hasRunning = Array.isArray(records) && records.some(r => ["pending", "analyzing"].includes(String(r.status || "")));
+      if (hasRunning) {
+        scheduleHistoryPolling(3000);
+      } else {
+        stopHistoryPolling();
+      }
+    });
     return;
   }
+
+  stopHistoryPolling();
 
   if (page === "risk") {
     const view = document.getElementById("view-risk");
@@ -1143,7 +1181,7 @@ async function loadHistory() {
     const records = await res.json();
     if (!records.length) {
       els.historyList.innerHTML = '<div class="muted" style="padding: 16px;">暂无任务历史</div>';
-      return;
+      return [];
     }
     els.historyList.innerHTML = records.map(record => {
       const status = formatStatus(record.status);
@@ -1152,6 +1190,9 @@ async function loadHistory() {
       `;
       let extraActions = `
         <button class="btn btn--secondary" onclick="switchToChatProject('${escapeHtml(record.id || "")}')">设为对话项目</button>
+      `;
+      const deleteAction = `
+        <button class="btn btn--danger" onclick="deleteHistoryRecord('${escapeHtml(record.id || "")}')">删除</button>
       `;
 
       if (record.status === "analyzing") {
@@ -1182,13 +1223,16 @@ async function loadHistory() {
             <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end;">
               ${primaryAction}
               ${extraActions}
+              ${deleteAction}
             </div>
           </div>
         </div>
       `;
     }).join("");
+    return records;
   } catch (e) {
     els.historyList.innerHTML = `<div class="muted" style="padding: 16px;">加载失败: ${escapeHtml(e.message)}</div>`;
+    return [];
   }
 }
 
@@ -1204,6 +1248,33 @@ async function loadRagProjects() {
   } catch (e) {
     console.warn("Failed to load rag projects", e);
     state.ragProjects = [];
+  }
+}
+
+async function loadConversationMemory(recordId) {
+  const rid = String(recordId || "").trim();
+  if (!rid) {
+    state.chatMessages = [];
+    renderChat();
+    return;
+  }
+
+  try {
+    const params = new URLSearchParams({
+      session_id: state.chatSessionId || DEFAULT_CHAT_SESSION_ID,
+      limit: "30",
+    });
+    const res = await fetch(`${API_BASE}/rag/conversation/${encodeURIComponent(rid)}?${params.toString()}`);
+    if (!res.ok) throw new Error("会话记忆加载失败");
+    const data = await res.json();
+    state.chatMessages = Array.isArray(data.history)
+      ? data.history.map(item => ({ role: item.role || "assistant", content: item.content || "" }))
+      : [];
+    renderChat();
+  } catch (e) {
+    console.warn("Failed to load conversation memory", e);
+    state.chatMessages = [];
+    renderChat();
   }
 }
 
@@ -1275,20 +1346,40 @@ function renderChat() {
 function renderEvidence(contexts) {
   if (!els.chatEvidence) return;
   if (!contexts || !contexts.length) {
-    els.chatEvidence.innerHTML = '<div class="muted" style="padding: 10px 12px;">本轮未返回证据片段</div>';
+    els.chatEvidence.innerHTML = '<div class="muted" style="padding: 10px 12px;">本轮未命中关联文件</div>';
     return;
   }
+
+  const extractFile = (ctx) => {
+    const raw = String(ctx?.text || "");
+    const fromMeta = (raw.match(/(?:^|\n)文件:([^\n]+)/) || [])[1] || "";
+    const source = String(fromMeta || ctx?.path || "").trim();
+    if (!source) return "";
+    const clean = source.replace(/\\/g, "/");
+    const parts = clean.split("/").filter(Boolean);
+    return parts.length ? parts[parts.length - 1] : clean;
+  };
+
+  const files = [];
+  const seen = new Set();
+  for (const ctx of contexts) {
+    const file = extractFile(ctx);
+    if (!file || seen.has(file)) continue;
+    seen.add(file);
+    files.push(file);
+    if (files.length >= 10) break;
+  }
+
+  if (!files.length) {
+    els.chatEvidence.innerHTML = '<div class="muted" style="padding: 10px 12px;">本轮未命中关联文件</div>';
+    return;
+  }
+
   els.chatEvidence.innerHTML = `
-    <div style="font-size: 12px; font-weight: 600; margin-bottom: 8px;">检索证据 (Top ${contexts.length})</div>
-    ${contexts.slice(0, 5).map(ctx => {
-      const snippet = String(ctx.text || "").replace(/\s+/g, " ").slice(0, 220);
-      return `
-        <div class="evidence-item">
-          <div class="evidence-item__path">${escapeHtml(ctx.path || "unknown")}</div>
-          <div class="evidence-item__text">${escapeHtml(snippet)}${snippet.length >= 220 ? "..." : ""}</div>
-        </div>
-      `;
-    }).join("")}
+    <div class="chat-file-hints__title">关联代码文件</div>
+    <div class="chat-file-hints">
+      ${files.map(name => `<span class="chat-file-chip">${escapeHtml(name)}</span>`).join("")}
+    </div>
   `;
 }
 
@@ -1319,7 +1410,7 @@ async function sendChatMessage() {
       body: JSON.stringify({
         record_id: state.activeRecordId,
         message: text,
-        history: state.chatMessages.slice(-8),
+        session_id: state.chatSessionId || DEFAULT_CHAT_SESSION_ID,
         top_k: 6,
       }),
     });
@@ -1342,9 +1433,31 @@ async function sendChatMessage() {
 
 window.selectRagProject = (id) => {
   setActiveRecordId(id);
-  state.chatMessages = [];
   renderProjectList();
-  renderChat();
+  loadConversationMemory(state.activeRecordId);
+};
+
+window.resetConversationMemory = async () => {
+  if (!state.activeRecordId) return;
+  const confirmed = window.confirm("确认开始新会话吗？当前项目的对话记忆会被清空。");
+  if (!confirmed) return;
+
+  try {
+    const params = new URLSearchParams({
+      session_id: state.chatSessionId || DEFAULT_CHAT_SESSION_ID,
+    });
+    const res = await fetch(`${API_BASE}/rag/conversation/${encodeURIComponent(state.activeRecordId)}?${params.toString()}`, {
+      method: "DELETE",
+    });
+    if (!res.ok) throw new Error("清空会话失败");
+    state.chatMessages = [];
+    renderChat();
+    if (els.chatEvidence) {
+      els.chatEvidence.innerHTML = '<div class="muted" style="padding: 10px 12px;">已开始新会话，上下文记忆已清空。</div>';
+    }
+  } catch (e) {
+    alert(`清空失败: ${e.message}`);
+  }
 };
 
 window.switchToChatProject = (id) => {
@@ -1367,9 +1480,43 @@ window.startAnalyze = async (id) => {
   try {
     const res = await fetch(`${API_BASE}/analyze/${encodeURIComponent(id)}`, { method: "POST" });
     if (!res.ok) throw new Error("启动分析失败");
-    await loadHistory();
+    const records = await loadHistory();
+    const hasRunning = Array.isArray(records) && records.some(r => ["pending", "analyzing"].includes(String(r.status || "")));
+    if (hasRunning) scheduleHistoryPolling(2000);
   } catch (e) {
     alert(`启动失败: ${e.message}`);
+  }
+};
+
+window.deleteHistoryRecord = async (id) => {
+  if (!id) return;
+  const confirmed = window.confirm("确认删除该历史任务吗？删除后无法恢复。");
+  if (!confirmed) return;
+
+  try {
+    const res = await fetch(`${API_BASE}/history/${encodeURIComponent(id)}`, { method: "DELETE" });
+    if (!res.ok) {
+      let detail = "删除失败";
+      try {
+        const body = await res.json();
+        detail = body.detail || detail;
+      } catch {
+        // Keep default detail.
+      }
+      throw new Error(detail);
+    }
+
+    if (state.activeRecordId === id) {
+      setActiveRecordId("");
+      state.chatMessages = [];
+      renderChat();
+    }
+
+    await loadHistory();
+    await loadRagProjects();
+    renderProjectList();
+  } catch (e) {
+    alert(`删除失败: ${e.message}`);
   }
 };
 
@@ -1431,6 +1578,7 @@ async function uploadAndAnalyze(file) {
     if (!analyzeRes.ok) throw new Error("分析启动失败");
 
     await loadHistory();
+    scheduleHistoryPolling(2000);
     alert("上传成功，已开始分析。可在历史任务查看状态。");
   } catch (e) {
     alert(`操作失败: ${e.message}`);
@@ -1449,6 +1597,7 @@ async function bootstrap() {
   });
 
   if (els.chatSendBtn) els.chatSendBtn.addEventListener("click", sendChatMessage);
+  if (els.chatResetBtn) els.chatResetBtn.addEventListener("click", window.resetConversationMemory);
   if (els.chatInput) {
     els.chatInput.addEventListener("keydown", (e) => {
       if (e.key === "Enter") sendChatMessage();

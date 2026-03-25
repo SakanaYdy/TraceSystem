@@ -80,7 +80,7 @@ class ChromaVectorStore:
             out = collection.query(
                 query_embeddings=[list(query_embedding)],
                 n_results=max(1, top_k),
-                include=["metadatas", "documents", "distances", "ids"],
+                include=["metadatas", "documents", "distances"],
             )
         except Exception:
             return []

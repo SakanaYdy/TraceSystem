@@ -1,0 +1,12 @@
+{
+  "turn_count": 1,
+  "last_user_message": "详细说明登录如何实现",
+  "seen_context_keys": [
+    "output/feature_chain_index_docs.jsonl#9:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_cbTask|output/feature_chain_index_docs.jsonl#9:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_cbTask:0",
+    "output/feature_chain_index_docs.jsonl#2:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnDelete|output/feature_chain_index_docs.jsonl#2:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnDelete:0",
+    "output/feature_chain_index_docs.jsonl#19:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnEdit|output/feature_chain_index_docs.jsonl#19:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnEdit:0",
+    "output/feature_chain_index_docs.jsonl#13:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnStartTimer|output/feature_chain_index_docs.jsonl#13:com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnStartTimer:0",
+    "output/feature_chain_index_docs.jsonl#23:com.example.smartplanner.TaskAdapter.getPosition#9c52825423|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnEdit|output/feature_chain_index_docs.jsonl#23:com.example.smartplanner.TaskAdapter.getPosition#9c52825423|com.example.smartplanner.UI.AiFragment_TaskAdapter_btnEdit:0"
+  ],
+  "updated_at": "2026-03-23T15:48:56"
+}

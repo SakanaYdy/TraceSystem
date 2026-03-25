@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TraceSystem - 源代码分析平台</title>
-    <link rel="stylesheet" href="./styles.css?v=20260316-4" />
+    <link rel="stylesheet" href="./styles.css?v=20260323-1" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.23.0/cytoscape.min.js"></script>
   </head>
@@ -78,6 +78,7 @@
               <div class="chat-evidence" id="chatEvidence"></div>
               <div class="chat-input-row">
                 <input id="chatInput" class="input" type="text" placeholder="例如：登录功能的核心调用链和风险点是什么？" />
+                <button id="chatResetBtn" class="btn btn--secondary">新会话</button>
                 <button id="chatSendBtn" class="btn">发送</button>
               </div>
             </section>
@@ -317,6 +318,6 @@
       </div>
     </div>
 
-    <script type="module" src="./main.js?v=20260316-3"></script>
+    <script type="module" src="./main.js?v=20260323-1"></script>
   </body>
 </html>

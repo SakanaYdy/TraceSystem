@@ -1,23 +1,10 @@
 [
   {
-    "id": "39ab4337-e30a-409d-8130-6a8dd587bc00",
+    "id": "62dbae17-c1f3-4146-b901-f72525d0a3d5",
     "filename": "smartplanner.zip",
-    "upload_time": "2026-03-05 16:52:00",
+    "upload_time": "2026-03-23 16:39:12",
     "status": "completed",
-    "result_path": "/frontend/index.html"
-  },
-  {
-    "id": "a911a090-cfcf-4239-8022-b0e76e939b36",
-    "filename": "smartplanner.zip",
-    "upload_time": "2026-03-05 16:43:37",
-    "status": "completed",
-    "result_path": "/frontend/index.html"
-  },
-  {
-    "id": "50b92b85-37ef-4764-86a5-6fbfa4aab742",
-    "filename": "smartplanner.zip",
-    "upload_time": "2026-03-05 16:39:47",
-    "status": "completed",
-    "result_path": "/frontend/index.html"
+    "result_path": "/frontend/index.html",
+    "output_dir": "D:\\nju\\源代码解析\\TraceSystem\\output\\smartplanner_163913"
   }
 ]

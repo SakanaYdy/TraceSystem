@@ -1,0 +1,18 @@
+{
+  "record_id": "demo_record",
+  "updated_at": "2026-03-23T17:11:31",
+  "digest": "5e3be51ebfc10f1e8d9b9bfd25e39a30ba98110553618806411caf67d3548111",
+  "doc_count": 42,
+  "chunk_count": 72,
+  "vector_result": {
+    "enabled": true,
+    "indexed": 0,
+    "error": "Expected IDs to be unique, found duplicates of: demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863:0, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8:0, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8:1, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.TaskAdapter$TaskViewHolder.bind#397485bcc8:2, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.service.AiApi.getTaskBreakdown#3eafad0801:0, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.model.AiTask.setCompleted#900ddfe857:0, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.model.AiTask.getDescription#f3c241661a:0, demo_record:output/feature_chain_index_docs.jsonl#com.example.smartplanner.TaskAdapter.onBindViewHolder#eae509060c:0 in add.",
+    "collection": "project_demo_record"
+  },
+  "graph_result": {
+    "enabled": true,
+    "indexed": 0,
+    "error": "Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):\nFailed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] 由于目标计算机积极拒绝，无法连接。)\nFailed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] 由于目标计算机积极拒绝，无法连接。)"
+  }
+}

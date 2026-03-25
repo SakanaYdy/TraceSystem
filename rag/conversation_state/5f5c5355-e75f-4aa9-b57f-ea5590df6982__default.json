@@ -1,0 +1,13 @@
+{
+  "turn_count": 1,
+  "last_user_message": "详细说明这个项目如何实现的登录",
+  "seen_context_keys": [
+    "uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/TaskLogGroup.java|uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/TaskLogGroup.java:fn:setTitle:1",
+    "uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/TaskLogGroup.java|uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/TaskLogGroup.java:fn:getTitle:0",
+    "uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/res/xml/backup_rules.xml|uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/res/xml/backup_rules.xml:0",
+    "uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/model/AiTask.java|uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/java/com/example/smartplanner/model/AiTask.java:fn:AiTask:5",
+    "uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/res/xml/data_extraction_rules.xml|uploads/5f5c5355-e75f-4aa9-b57f-ea5590df6982/smartplanner/app/src/main/res/xml/data_extraction_rules.xml:0",
+    "output/feature_chain_index_docs.jsonl#31:com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863|com.example.smartplanner.UI.LogFragment_TaskLogGroupAda_8c6826b9|output/feature_chain_index_docs.jsonl#31:com.example.smartplanner.TaskLogGroup.setTitle#d5fbb3c863|com.example.smartplanner.UI.LogFragment_TaskLogGroupAda_8c6826b9:0"
+  ],
+  "updated_at": "2026-03-23T16:35:54"
+}

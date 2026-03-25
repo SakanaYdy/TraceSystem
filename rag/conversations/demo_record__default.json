@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "请说明登录流程涉及哪些代码"
+  },
+  {
+    "role": "assistant",
+    "content": "结论：这个能力的核心实现是 `任务项：删除`，关键方法是 `com.example.smartplanner.UI.AiFragment.onDeleteClick#c1be449bfe`。\n关键依据：\n1. 在【任务项：删除】里，关键方法是 AiFragment.onDeleteClick；证据显示：页面:com.example.smartplanner.UI.AiFragment 控件:btnDelete 文案:删除 签名:@Override public void onDeleteClick(AiTask task) { 位置:ap...（来源：功能分析结果）\n2. 在【AI】里，关键方法是 AiApi.getTaskBreakdown；证据显示：页面:com.example.smartplanner.UI.AiFragment 控件:btnAiTask 文案:AI任务拆分 签名:@POST(\"open_api/v2/chat\") 位置:app/src/main/java/com/e...（来源：功能分析结果）\n3. 在【任务项：删除】里，关键方法是 TaskAdapter.onBindViewHolder；证据显示：页面:com.example.smartplanner.UI.AiFragment 控件:btnDelete 文案:删除 签名:@Override public void onBindViewHolder(@NonNull TaskView...（来源：功能分析结果）\n4. 在【任务项：删除】里，关键方法是 TaskAdapter$TaskViewHolder.bind；证据显示：页面:com.example.smartplanner.UI.AiFragment 控件:btnDelete 文案:删除 签名:public void bind(final AiTask task, final OnTaskItemClic...（来源：功能分析结果）\n5. 在【任务项：删除】里，关键方法是 TaskAdapter.getTasks；证据显示：页面:com.example.smartplanner.UI.AiFragment 控件:btnDelete 文案:删除 签名:public List<AiTask> getTasks() { 位置:app/src/main/java/co...（来源：功能分析结果）\n下一步建议：要我继续的话，我可以把这几个证据整理成“入口 -> 处理 -> 输出”的执行路径。"
+  }
+]
